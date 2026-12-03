@@ -1,0 +1,513 @@
+[
+  {
+    "id": "pear_asaka",
+    "name": "ピーアーク朝霞",
+    "station": "朝霞",
+    "station_order": 1,
+    "address": "埼玉県朝霞市本町3-1-56",
+    "tel": "048-461-5477",
+    "open_time": "10:00",
+    "slot_units": null,
+    "x_url": "",
+    "manager_x_url": "",
+    "special_days": [
+      "3のつく日",
+      "9のつく日"
+    ],
+    "special_digits": [
+      3,
+      9
+    ],
+    "has_stats": false
+  },
+  {
+    "id": "million_wako_p",
+    "name": "ミリオン和光店パチンコ館",
+    "station": "和光市",
+    "station_order": 2,
+    "address": "埼玉県和光市丸山台1-11-1",
+    "tel": "",
+    "open_time": "10:00",
+    "slot_units": null,
+    "x_url": "",
+    "manager_x_url": "",
+    "special_days": [
+      "0のつく日"
+    ],
+    "special_digits": [
+      0
+    ],
+    "has_stats": false
+  },
+  {
+    "id": "million_wako_s",
+    "name": "ミリオン和光店スロット館",
+    "station": "和光市",
+    "station_order": 2,
+    "address": "埼玉県和光市本町3-3-1",
+    "tel": "048-469-0904",
+    "open_time": "10:00",
+    "slot_units": null,
+    "x_url": "",
+    "manager_x_url": "",
+    "special_days": [
+      "0のつく日",
+      "5のつく日"
+    ],
+    "special_digits": [
+      0,
+      5
+    ],
+    "has_stats": false
+  },
+  {
+    "id": "exa_first",
+    "name": "EXA FIRST",
+    "station": "成増",
+    "station_order": 3,
+    "address": "東京都板橋区成増2-12-7",
+    "tel": "03-6904-3265",
+    "open_time": "10:00",
+    "slot_units": 403,
+    "x_url": "https://x.com/exafirst_2024",
+    "manager_x_url": "",
+    "special_days": [
+      "1のつく日",
+      "7のつく日"
+    ],
+    "special_digits": [
+      1,
+      7
+    ],
+    "has_stats": true
+  },
+  {
+    "id": "concert_hall_f_narimasu",
+    "name": "コンサートホールエフ成増",
+    "station": "成増",
+    "station_order": 3,
+    "address": "東京都板橋区成増2-21-21 2",
+    "tel": "",
+    "open_time": "10:00",
+    "slot_units": null,
+    "x_url": "https://x.com/narimas1130",
+    "manager_x_url": "",
+    "special_days": [
+      "2のつく日",
+      "8のつく日"
+    ],
+    "special_digits": [
+      2,
+      8
+    ],
+    "has_stats": false
+  },
+  {
+    "id": "shogun_shimoakatsuka",
+    "name": "将軍 下赤塚店",
+    "station": "下赤塚",
+    "station_order": 4,
+    "address": "東京都板橋区赤塚新町1-21-9",
+    "tel": "03-5904-5339",
+    "open_time": "10:00",
+    "slot_units": null,
+    "x_url": "https://x.com/shoukunps",
+    "manager_x_url": "",
+    "special_days": [
+      "6のつく日"
+    ],
+    "special_digits": [
+      6
+    ],
+    "has_stats": false
+  },
+  {
+    "id": "parlor_dios_shimoakatsuka",
+    "name": "パーラーディオス 下赤塚本店",
+    "station": "下赤塚",
+    "station_order": 4,
+    "address": "東京都板橋区赤塚2-1-8",
+    "tel": "03-5968-6331",
+    "open_time": "10:00",
+    "slot_units": 74,
+    "x_url": "",
+    "manager_x_url": "",
+    "special_days": [],
+    "special_digits": [],
+    "has_stats": true
+  },
+  {
+    "id": "parlor_world",
+    "name": "パーラーワールド",
+    "station": "東武練馬",
+    "station_order": 5,
+    "address": "東京都板橋区徳丸3-17-5",
+    "tel": "03-3550-0395",
+    "open_time": "10:00",
+    "slot_units": null,
+    "x_url": "",
+    "manager_x_url": "",
+    "special_days": [],
+    "special_digits": [],
+    "has_stats": false
+  },
+  {
+    "id": "million_tobunerima_s",
+    "name": "ミリオン東武練馬店スロット館",
+    "station": "東武練馬",
+    "station_order": 5,
+    "address": "東京都練馬区北町2-21-9",
+    "tel": "",
+    "open_time": "10:00",
+    "slot_units": null,
+    "x_url": "",
+    "manager_x_url": "",
+    "special_days": [
+      "0のつく日"
+    ],
+    "special_digits": [
+      0
+    ],
+    "has_stats": false
+  },
+  {
+    "id": "seed_kamiitabashi",
+    "name": "シード 上板橋店",
+    "station": "上板橋",
+    "station_order": 6,
+    "address": "東京都板橋区常盤台4-33-8 1階",
+    "tel": "03-6906-4643",
+    "open_time": "10:00",
+    "slot_units": null,
+    "x_url": "",
+    "manager_x_url": "",
+    "special_days": [],
+    "special_digits": [],
+    "has_stats": false
+  },
+  {
+    "id": "white_tiger",
+    "name": "ホワイトタイガー",
+    "station": "上板橋",
+    "station_order": 6,
+    "address": "東京都板橋区常盤台4-34-1",
+    "tel": "",
+    "open_time": "10:00",
+    "slot_units": null,
+    "x_url": "",
+    "manager_x_url": "",
+    "special_days": [],
+    "special_digits": [],
+    "has_stats": false
+  },
+  {
+    "id": "crown_tokiwadai",
+    "name": "クラウン ときわ台",
+    "station": "ときわ台",
+    "station_order": 7,
+    "address": "東京都板橋区南常盤台1-22-10",
+    "tel": "",
+    "open_time": "10:00",
+    "slot_units": null,
+    "x_url": "",
+    "manager_x_url": "",
+    "special_days": [],
+    "special_digits": [],
+    "has_stats": false
+  },
+  {
+    "id": "yasuda5",
+    "name": "YASUDA5",
+    "station": "大山",
+    "station_order": 8,
+    "address": "東京都板橋区大山東町60-10",
+    "tel": "03-3964-3436",
+    "open_time": "10:00",
+    "slot_units": 238,
+    "x_url": "https://x.com/y_yasuda5",
+    "x_url_sub": "https://x.com/y_yasuda5",
+    "manager_x_url": "yy_yasuda5",
+    "special_days": [
+      "5のつく日"
+    ],
+    "special_digits": [
+      5
+    ],
+    "has_stats": true
+  },
+  {
+    "id": "rakuen_oyama",
+    "name": "楽園 ハッピーロード大山",
+    "station": "大山",
+    "station_order": 8,
+    "address": "東京都板橋区大山町32-3",
+    "tel": "03-3955-7700",
+    "open_time": "10:00",
+    "slot_units": null,
+    "x_url": "https://x.com/ooyama_rakuen",
+    "manager_x_url": "",
+    "special_days": [
+      "1のつく日",
+      "7のつく日"
+    ],
+    "special_digits": [
+      1,
+      7
+    ],
+    "has_stats": false
+  },
+  {
+    "id": "maruhan_oyama",
+    "name": "マルハン大山店",
+    "station": "大山",
+    "station_order": 8,
+    "address": "東京都板橋区大山町39-1 マルハン大山ビル",
+    "tel": "03-5964-6222",
+    "open_time": "10:00",
+    "slot_units": null,
+    "x_url": "https://x.com/MARUHANooyama",
+    "manager_x_url": "https://x.com/shuji_pten",
+    "special_days": [
+      "7のつく日"
+    ],
+    "special_digits": [
+      7
+    ],
+    "has_stats": false
+  },
+  {
+    "id": "slot_ocean",
+    "name": "スロットオーシャン",
+    "station": "大山",
+    "station_order": 8,
+    "address": "東京都板橋区大山東町21-5",
+    "tel": "03-5375-1199",
+    "open_time": "10:00",
+    "slot_units": null,
+    "x_url": "https://x.com/ooyama_ocean888",
+    "manager_x_url": "",
+    "special_days": [],
+    "special_digits": [],
+    "has_stats": false
+  },
+  {
+    "id": "new_sports",
+    "name": "ニュースポーツ",
+    "station": "下板橋",
+    "station_order": 9,
+    "address": "東京都板橋区板橋1-53-4",
+    "tel": "03-3963-4397",
+    "open_time": "10:00",
+    "slot_units": null,
+    "x_url": "",
+    "manager_x_url": "",
+    "special_days": [],
+    "special_digits": [],
+    "has_stats": false
+  },
+  {
+    "id": "yasuda_nishiikebukuro6",
+    "name": "やすだ 西池袋6号店",
+    "station": "池袋",
+    "station_order": 10,
+    "address": "東京都豊島区西池袋1-36-3",
+    "tel": "03-3982-6560",
+    "open_time": "10:00",
+    "slot_units": null,
+    "x_url": "",
+    "manager_x_url": "",
+    "special_days": [
+      "6のつく日"
+    ],
+    "special_digits": [
+      6
+    ],
+    "has_stats": false
+  },
+  {
+    "id": "koshien_ikebukuro",
+    "name": "甲子園 池袋店",
+    "station": "池袋",
+    "station_order": 10,
+    "address": "東京都豊島区西池袋1-22-8 第1三笠ビル 1F・B1",
+    "tel": "03-3971-2081",
+    "open_time": "10:00",
+    "slot_units": null,
+    "x_url": "",
+    "manager_x_url": "",
+    "special_days": [],
+    "special_digits": [],
+    "has_stats": false
+  },
+  {
+    "id": "maruhan_ikebukuro",
+    "name": "マルハン池袋店",
+    "station": "池袋",
+    "station_order": 10,
+    "address": "東京都豊島区東池袋1-43-5 文芸坐ビル B1F・1F・2F",
+    "tel": "03-3971-6605",
+    "open_time": "10:00",
+    "slot_units": null,
+    "x_url": "",
+    "manager_x_url": "",
+    "special_days": [
+      "7のつく日"
+    ],
+    "special_digits": [
+      7
+    ],
+    "has_stats": false
+  },
+  {
+    "id": "maruhan_ikebukuro_slotbase",
+    "name": "マルハン池袋SLOTBASE",
+    "station": "池袋",
+    "station_order": 10,
+    "address": "東京都豊島区東池袋1-43-6 D-BOXビル 1F",
+    "tel": "03-3971-6605",
+    "open_time": "10:00",
+    "slot_units": null,
+    "x_url": "",
+    "manager_x_url": "",
+    "special_days": [
+      "7のつく日"
+    ],
+    "special_digits": [
+      7
+    ],
+    "has_stats": false
+  },
+  {
+    "id": "yasuda7",
+    "name": "YASUDA7",
+    "station": "池袋",
+    "station_order": 10,
+    "address": "東京都豊島区東池袋1-42-3 安田屋東口ビル",
+    "tel": "03-3981-6118",
+    "open_time": "10:00",
+    "slot_units": 255,
+    "x_url": "https://x.com/yasuda_ike7",
+    "manager_x_url": "https://x.com/y_tencho_hassy",
+    "special_days": [
+      "7のつく日"
+    ],
+    "special_digits": [
+      7
+    ],
+    "has_stats": true
+  },
+  {
+    "id": "yasuda9",
+    "name": "YASUDA9",
+    "station": "池袋",
+    "station_order": 10,
+    "address": "東京都豊島区東池袋1-42-4 1階・栃木屋本店ビル",
+    "tel": "03-3981-6118",
+    "open_time": "10:00",
+    "slot_units": null,
+    "x_url": "https://x.com/yasuda_ike7",
+    "manager_x_url": "https://x.com/y_tencho_hassy",
+    "special_days": [
+      "9のつく日"
+    ],
+    "special_digits": [
+      9
+    ],
+    "has_stats": false
+  },
+  {
+    "id": "rakuen_ikebukuro",
+    "name": "楽園 池袋店",
+    "station": "池袋",
+    "station_order": 10,
+    "address": "東京都豊島区南池袋1-24-5",
+    "tel": "03-5956-5955",
+    "open_time": "10:00",
+    "slot_units": null,
+    "x_url": "",
+    "manager_x_url": "",
+    "special_days": [
+      "1のつく日",
+      "7のつく日"
+    ],
+    "special_digits": [
+      1,
+      7
+    ],
+    "has_stats": false
+  },
+  {
+    "id": "rakuen_ikebukuro_greenside",
+    "name": "楽園池袋店グリーンサイド",
+    "station": "池袋",
+    "station_order": 10,
+    "address": "東京都豊島区南池袋1-26-8 第16野萩ビル",
+    "tel": "03-5956-5955",
+    "open_time": "10:00",
+    "slot_units": 336,
+    "x_url": "",
+    "manager_x_url": "",
+    "special_days": [
+      "1のつく日",
+      "7のつく日"
+    ],
+    "special_digits": [
+      1,
+      7
+    ],
+    "has_stats": true
+  },
+  {
+    "id": "slot_toho_ikebukuro",
+    "name": "SLOT TOHO池袋店",
+    "station": "池袋",
+    "station_order": 10,
+    "address": "東京都豊島区東池袋1-11-1 池袋東口ホテルホワイトシティ 1F・B1F",
+    "tel": "03-3980-2769",
+    "open_time": "10:00",
+    "slot_units": null,
+    "x_url": "",
+    "manager_x_url": "",
+    "special_days": [],
+    "special_digits": [],
+    "has_stats": false
+  },
+  {
+    "id": "prego_ex_ikebukuro",
+    "name": "プレゴEX 池袋南口店",
+    "station": "池袋",
+    "station_order": 10,
+    "address": "東京都豊島区南池袋1-21-2 1階・ヒューマックスパビリオン南池袋",
+    "tel": "03-6890-0159",
+    "open_time": "10:00",
+    "slot_units": null,
+    "x_url": "",
+    "manager_x_url": "",
+    "special_days": [
+      "5のつく日"
+    ],
+    "special_digits": [
+      5
+    ],
+    "has_stats": false
+  },
+  {
+    "id": "smart_prego_ikebukuro",
+    "name": "スマートプレゴ池袋",
+    "station": "池袋",
+    "station_order": 10,
+    "address": "東京都豊島区南池袋1-21-2 B1F・ヒューマックスパビリオン南池袋",
+    "tel": "03-6890-0159",
+    "open_time": "10:00",
+    "slot_units": null,
+    "x_url": "",
+    "manager_x_url": "",
+    "special_days": [
+      "5のつく日"
+    ],
+    "special_digits": [
+      5
+    ],
+    "has_stats": false
+  }
+]

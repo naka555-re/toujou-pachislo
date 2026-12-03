@@ -1,0 +1,61 @@
+{
+  "store_id": "exa_first",
+  "updated_at": "2026-12-02",
+  "period": "2026-09-01 〜 2026-11-30",
+  "matrix_summary": [
+    {
+      "category": "特日 × 取材重複",
+      "days": 6,
+      "avg_diff": 245,
+      "win_rate": 48.5,
+      "note": "対象機種・並び傾向が明確に出やすい最優先日"
+    },
+    {
+      "category": "特日のみ（取材なし）",
+      "days": 12,
+      "avg_diff": 110,
+      "win_rate": 43.2,
+      "note": "メイン機種中心にベース高め"
+    },
+    {
+      "category": "通常日 × 取材のみ",
+      "days": 9,
+      "avg_diff": -35,
+      "win_rate": 38.0,
+      "note": "ピンポイント投入はあるが全体は控えめ"
+    },
+    {
+      "category": "通常営業（特日・取材なし）",
+      "days": 64,
+      "avg_diff": -120,
+      "win_rate": 34.1,
+      "note": "基本回収ベース"
+    }
+  ],
+  "media_breakdown": [
+    {
+      "media_name": "スロパチ系取材A",
+      "overlap_special": true,
+      "days": 3,
+      "avg_diff": 320,
+      "win_rate": 51.0,
+      "strong_models": ["マイジャグラーV", "スマスロモンキーターンV"]
+    },
+    {
+      "media_name": "スロパチ系取材A",
+      "overlap_special": false,
+      "days": 4,
+      "avg_diff": 40,
+      "win_rate": 41.5,
+      "strong_models": ["アイムジャグラーEX"]
+    },
+    {
+      "media_name": "媒体B取材",
+      "overlap_special": false,
+      "days": 5,
+      "avg_diff": -95,
+      "win_rate": 35.2,
+      "strong_models": ["特筆傾向なし"]
+    }
+  ]
+}

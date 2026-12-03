@@ -1,0 +1,1496 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YASUDA7（池袋駅）の特日・取材・店長X分析 | 東武東上線 スロットデータラボ</title>
+  <meta name="description" content="東武東上線池袋駅「YASUDA7」の特日（7のつく日）・媒体取材・店長X示唆・店舗公式告知データの統計分析レポート。">
+  <link rel="canonical" href="https://naka555-re.github.io/toujou-pachislo/stores/yasuda7.html">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="site-title"><a href="../index.html">東武東上線 スロットデータラボ</a></div>
+      <p class="subtitle">沿線ホールの特日・取材実績・月間差枚ランキングの統計アーカイブ</p>
+      <nav class="header-nav">
+        <a href="../index.html" class="nav-link">店舗一覧・個別分析</a>
+        <a href="../battle.html" class="nav-link">🏆 月間差枚バトル（3部門）</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb">
+      <a href="../index.html">← 店舗一覧に戻る</a> ／ 池袋駅エリア
+    </nav>
+
+    <section class="card">
+      <div class="store-top-row">
+        <div>
+          <span class="station-badge">池袋駅</span>
+          <h1>YASUDA7</h1>
+        </div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;"><a href="https://x.com/yasuda_ike7" target="_blank" rel="noopener noreferrer" class="x-link-btn">𝕏 店舗公式 (@yasuda_ike7)</a><a href="https://x.com/y_tencho_hassy" target="_blank" rel="noopener noreferrer" class="x-link-btn" style="background:#b91c1c;">𝕏 店長X (@y_tencho_hassy)</a></div>
+      </div>
+      <p class="store-meta">住所：東京都豊島区東池袋1-42-3 安田屋東口ビル ／ 営業時間：10:00〜 ／ TEL：03-3981-6118 ／ スロット台数：255台</p>
+      <div class="tag-list"><span class="tag">7のつく日</span></div>
+    </section>
+
+    
+
+    <!-- 広告枠プレースホルダー -->
+    <!-- <div class="ad-slot"></div> -->
+
+    <section>
+      
+        <div class="card takeaway-card">
+          <h3>狙い目・立ち回りサマリー（結論）</h3>
+          <p class="store-meta">集計期間：2026-07-09 〜 2026-11-21（計135営業日 / 最終更新：2026-12-03）</p>
+          <div class="takeaway-grid">
+            <div class="takeaway-box">
+              <div class="takeaway-label">最優先の狙い目条件</div>
+              <div class="takeaway-val"><strong>特日のみ（取材なし）</strong><br>台平均 <span class="val-plus">+335枚</span> / 出率 <span class="val-plus">102.44%</span>（3日）</div>
+            </div>
+            <div class="takeaway-box">
+              <div class="takeaway-label">期待できる媒体取材</div>
+              <div class="takeaway-val"><ul class='summary-list'><li><strong>創業月間 77周年 始まりノ刻 ヒカルの一挙両得 合同取材</strong>（1回 / <span class="val-plus">+193枚</span>）</li><li><strong>アナスロ調査隊 スタッフ来店取材</strong>（1回 / <span class="val-plus">+273枚</span>）</li><li><strong>全国一斉 豪砲取材</strong>（1回 / <span class="val-plus">+248枚</span>）</li></ul></div>
+            </div>
+            <div class="takeaway-box">
+              <div class="takeaway-label">強い店長ポスト・X示唆</div>
+              <div class="takeaway-val"><ul class='summary-list'><li><strong>LET&#x27;S PLAY</strong>（1回 / <span class="val-plus">+359枚</span>）</li><li><strong>全店合同賞品陳列開始 77th記念手ぬぐい</strong>（1回 / <span class="val-plus">+338枚</span>）</li><li><strong>当社オリジナル賞品陳列開始</strong>（2回 / <span class="val-plus">+313枚</span>）</li></ul></div>
+            </div>
+            <div class="takeaway-box">
+              <div class="takeaway-label">好調な指定おすすめ機種</div>
+              <div class="takeaway-val"><ul class='summary-list'><li><strong>ヴァルヴレイヴ2</strong>（7日 / <span class="val-plus">+684枚</span>）</li><li><strong>東京喰種</strong>（12日 / <span class="val-plus">+417枚</span>）</li><li><strong>戦国乙女5</strong>（111日 / <span class="val-plus">+306枚</span>）</li></ul></div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="card">
+          <h3>1. 特日 × 媒体取材 × 店長・店舗X 条件別パフォーマンス</h3>
+          <div class="chart-box">
+            <canvas id="conditionChart"></canvas>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>条件区分</th>
+                  <th class="num">日数</th>
+                  <th class="num">平均G数</th>
+                  <th class="num">台平均差枚</th>
+                  <th class="num">G数加重出率</th>
+                  <th class="num">勝率</th>
+                  <th class="num">好結果率</th>
+                  <th class="num">+2000枚超</th>
+                </tr>
+              </thead>
+              <tbody>
+            <tr>
+              <td><strong>特日 × 媒体取材</strong></td>
+              <td class="num">10日</td>
+              <td class="num">4,823G</td>
+              <td class="num cell-hot"><span class="val-plus">+257枚</span></td>
+              <td class="num"><span class="val-plus">101.78%</span></td>
+              <td class="num">40.4%</td>
+              <td class="num">29.2%</td>
+              <td class="num">55.0台</td>
+            </tr>
+            
+            <tr>
+              <td><strong>特日のみ（取材なし）</strong></td>
+              <td class="num">3日</td>
+              <td class="num">4,564G</td>
+              <td class="num cell-hot"><span class="val-plus">+335枚</span></td>
+              <td class="num"><span class="val-plus">102.44%</span></td>
+              <td class="num">40.4%</td>
+              <td class="num">29.2%</td>
+              <td class="num">56.7台</td>
+            </tr>
+            
+            <tr>
+              <td><strong>通常日 × 媒体取材</strong></td>
+              <td class="num">17日</td>
+              <td class="num">3,712G</td>
+              <td class="num cell-warm"><span class="val-plus">+75枚</span></td>
+              <td class="num">100.67%</td>
+              <td class="num">36.6%</td>
+              <td class="num">23.2%</td>
+              <td class="num">42.9台</td>
+            </tr>
+            
+            <tr>
+              <td><strong>通常日 × 店舗公式告知</strong></td>
+              <td class="num">48日</td>
+              <td class="num">2,709G</td>
+              <td class="num "><span class="val-minus">-77枚</span></td>
+              <td class="num"><span class="val-minus">99.06%</span></td>
+              <td class="num">33.5%</td>
+              <td class="num">18.1%</td>
+              <td class="num">28.2台</td>
+            </tr>
+            
+            <tr>
+              <td><strong>通常営業（特日・取材・告知なし）</strong></td>
+              <td class="num">57日</td>
+              <td class="num">2,718G</td>
+              <td class="num "><span class="val-minus">-68枚</span></td>
+              <td class="num"><span class="val-minus">99.17%</span></td>
+              <td class="num">33.4%</td>
+              <td class="num">18.1%</td>
+              <td class="num">29.0台</td>
+            </tr>
+            </tbody>
+            </table>
+          </div>
+        </div>
+        
+        <div class="card">
+          <h3>2. 特定日区分別の実績比較（出率順）</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>特定日区分</th>
+                  <th class="num">日数</th>
+                  <th class="num">平均G数</th>
+                  <th class="num">台平均差枚</th>
+                  <th class="num">G数加重出率</th>
+                  <th class="num">勝率</th>
+                  <th class="num">+2000枚超</th>
+                </tr>
+              </thead>
+              <tbody>
+            <tr>
+              <td><strong>7のつく日</strong></td>
+              <td class="num">13日</td>
+              <td class="num">4,763G</td>
+              <td class="num cell-hot"><span class="val-plus">+275枚</span></td>
+              <td class="num"><span class="val-plus">101.92%</span></td>
+              <td class="num">40.4%</td>
+              <td class="num">55.4台</td>
+            </tr>
+            
+            <tr>
+              <td><strong>通常日(その他)</strong></td>
+              <td class="num">122日</td>
+              <td class="num">2,859G</td>
+              <td class="num "><span class="val-minus">-50枚</span></td>
+              <td class="num"><span class="val-minus">99.41%</span></td>
+              <td class="num">33.9%</td>
+              <td class="num">30.6台</td>
+            </tr>
+            </tbody>
+            </table>
+          </div>
+        </div>
+        
+    <div class="card">
+      <h3>3. 媒体「取材」別の信頼度ランキング（全日程合算）</h3>
+      <p class="store-meta">「取材」を含む第三者媒体イベントのみを抽出し、括弧書き・開催日数を統合した総合実績</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>名称（全日程合算）</th>
+              <th class="num">開催回数</th>
+              <th class="num">台平均差枚</th>
+              <th class="num">加重出率</th>
+              <th class="num">勝率</th>
+              <th class="num">+2000枚超</th>
+              <th>好調機種傾向（3台以上稼働）</th>
+            </tr>
+          </thead>
+          <tbody>
+        <tr>
+          <td><strong>創業月間 77周年 始まりノ刻 ヒカルの一挙両得 合同取材</strong></td>
+          <td class="num">1回<span class="sub-num">（特日0）</span></td>
+          <td class="num cell-hot"><span class="val-plus">+193枚</span></td>
+          <td class="num"><span class="val-plus">102.37%</span></td>
+          <td class="num">32.4%</td>
+          <td class="num">35.0台</td>
+          <td>L戦国乙女5 業火を穿つ宿焔の双刃 (+3,944枚/1回) / L青春ブタ野郎はバニーガール先輩の夢を見ない (+2,693枚/1回)</td>
+        </tr>
+        
+        <tr>
+          <td><strong>アナスロ調査隊 スタッフ来店取材</strong></td>
+          <td class="num">1回<span class="sub-num">（特日1）</span></td>
+          <td class="num cell-hot"><span class="val-plus">+273枚</span></td>
+          <td class="num"><span class="val-plus">102.01%</span></td>
+          <td class="num">39.4%</td>
+          <td class="num">57.0台</td>
+          <td>スマスロ 攻殻機動隊 (+4,438枚/1回) / L無職転生～異世界行ったら本気だす～ (+4,223枚/1回)</td>
+        </tr>
+        
+        <tr>
+          <td><strong>全国一斉 豪砲取材</strong></td>
+          <td class="num">1回<span class="sub-num">（特日0）</span></td>
+          <td class="num cell-hot"><span class="val-plus">+248枚</span></td>
+          <td class="num"><span class="val-plus">101.95%</span></td>
+          <td class="num">39.8%</td>
+          <td class="num">53.0台</td>
+          <td>スマスロ とある魔術の禁書目録2 (+3,807枚/1回) / スロット ソードアート・オンラインⅡ (+3,333枚/1回)</td>
+        </tr>
+        
+        <tr>
+          <td><strong>YASUDA合同取材 ヒカルの一挙両得</strong></td>
+          <td class="num">3回<span class="sub-num">（特日0）</span></td>
+          <td class="num cell-hot"><span class="val-plus">+209枚</span></td>
+          <td class="num"><span class="val-plus">101.78%</span></td>
+          <td class="num">39.9%</td>
+          <td class="num">45.3台</td>
+          <td>スマスロ マギアレコード 魔法少女まどか☆マギカ外伝 (+3,514枚/2回) / 真打 吉宗 (+2,584枚/2回)</td>
+        </tr>
+        
+        <tr>
+          <td><strong>アナスロ調査班 スタッフ来店取材</strong></td>
+          <td class="num">9回<span class="sub-num">（特日9）</span></td>
+          <td class="num cell-hot"><span class="val-plus">+255枚</span></td>
+          <td class="num"><span class="val-plus">101.75%</span></td>
+          <td class="num">40.5%</td>
+          <td class="num">54.8台</td>
+          <td>スマスロ スーパーブラックジャック (+1,714枚/9回) / L聖闘士星矢 黄金十二宮 (+1,615枚/2回)</td>
+        </tr>
+        
+        <tr>
+          <td><strong>捉取材 ＜I ♥ イケブクロ 〜ブクロコラボ〜＞</strong></td>
+          <td class="num">3回<span class="sub-num">（特日0）</span></td>
+          <td class="num cell-hot"><span class="val-plus">+169枚</span></td>
+          <td class="num"><span class="val-plus">101.31%</span></td>
+          <td class="num">39.5%</td>
+          <td class="num">52.7台</td>
+          <td>スマスロ鉄拳6 (+2,419枚/3回) / スマスロ 甲鉄城のカバネリ 海門決戦 (+1,515枚/3回)</td>
+        </tr>
+        
+        <tr>
+          <td><strong>全店合同取材 双乱ノ刻 ＆ ヒカルの裏 一致団結</strong></td>
+          <td class="num">1回<span class="sub-num">（特日0）</span></td>
+          <td class="num cell-hot"><span class="val-plus">+128枚</span></td>
+          <td class="num"><span class="val-plus">101.07%</span></td>
+          <td class="num">34.3%</td>
+          <td class="num">43.0台</td>
+          <td>L戦国乙女5 業火を穿つ宿焔の双刃 (+4,799枚/1回) / スマスロ 甲鉄城のカバネリ 海門決戦 (+2,495枚/1回)</td>
+        </tr>
+        
+        <tr>
+          <td><strong>捉取材 ＜I ♥ BUKURO＞ 5回目の開催</strong></td>
+          <td class="num">1回<span class="sub-num">（特日0）</span></td>
+          <td class="num cell-warm"><span class="val-plus">+97枚</span></td>
+          <td class="num">100.90%</td>
+          <td class="num">35.7%</td>
+          <td class="num">41.0台</td>
+          <td>L魔法少女にあこがれて (+6,645枚/1回) / スロットVivy‐Fluorite Eye’s Song‐ (+2,994枚/1回)</td>
+        </tr>
+        
+        <tr>
+          <td><strong>全店合同取材 双乱ノ刻</strong></td>
+          <td class="num">1回<span class="sub-num">（特日0）</span></td>
+          <td class="num cell-warm"><span class="val-plus">+94枚</span></td>
+          <td class="num">100.62%</td>
+          <td class="num">43.5%</td>
+          <td class="num">60.0台</td>
+          <td>L戦国乙女5 業火を穿つ宿焔の双刃 (+3,385枚/1回) / L ToLOVEるダークネス TRANCE ver.8.7 (+3,263枚/1回)</td>
+        </tr>
+        
+        <tr>
+          <td><strong>オフミー半赫取材</strong></td>
+          <td class="num">2回<span class="sub-num">（特日0）</span></td>
+          <td class="num cell-warm"><span class="val-plus">+33枚</span></td>
+          <td class="num">100.45%</td>
+          <td class="num">33.5%</td>
+          <td class="num">30.5台</td>
+          <td>L邪神ちゃんドロップキック (+2,082枚/1回) / スマスロ シャーマンキング (+1,584枚/1回)</td>
+        </tr>
+        
+        <tr>
+          <td><strong>YASUDA創業襷取材 2番手</strong></td>
+          <td class="num">1回<span class="sub-num">（特日0）</span></td>
+          <td class="num "><span class="val-minus">-27枚</span></td>
+          <td class="num">99.77%</td>
+          <td class="num">34.0%</td>
+          <td class="num">41.0台</td>
+          <td>スマスロ スーパーブラックジャック (+2,213枚/1回) / スロット ソードアート・オンラインⅡ (+2,123枚/1回)</td>
+        </tr>
+        
+        <tr>
+          <td><strong>YASUDAMA やすだ東京神奈川合同取材</strong></td>
+          <td class="num">1回<span class="sub-num">（特日0）</span></td>
+          <td class="num "><span class="val-minus">-57枚</span></td>
+          <td class="num"><span class="val-minus">99.35%</span></td>
+          <td class="num">33.7%</td>
+          <td class="num">37.0台</td>
+          <td>真打 吉宗 (+3,976枚/1回) / スマスロ とある魔術の禁書目録2 (+3,197枚/1回)</td>
+        </tr>
+        
+        <tr>
+          <td><strong>やすだ東京神奈川 8月23日合同取材</strong></td>
+          <td class="num">1回<span class="sub-num">（特日0）</span></td>
+          <td class="num cell-cold"><span class="val-minus">-112枚</span></td>
+          <td class="num"><span class="val-minus">98.65%</span></td>
+          <td class="num">31.2%</td>
+          <td class="num">33.0台</td>
+          <td>スマスロ シャーマンキング (+2,660枚/1回) / L ToLOVEるダークネス TRANCE ver.8.7 (+1,590枚/1回)</td>
+        </tr>
+        
+        <tr>
+          <td><strong>やすだ合同取材W開催 始まりノ刻 ＆ ヒカルの一挙両得</strong></td>
+          <td class="num">1回<span class="sub-num">（特日0）</span></td>
+          <td class="num cell-cold"><span class="val-minus">-488枚</span></td>
+          <td class="num"><span class="val-minus">96.09%</span></td>
+          <td class="num">31.8%</td>
+          <td class="num">31.0台</td>
+          <td>L青春ブタ野郎はバニーガール先輩の夢を見ない (+2,723枚/1回) / スマスロ とある魔術の禁書目録2 (+2,527枚/1回)</td>
+        </tr>
+        </tbody>
+        </table>
+      </div>
+    </div>
+    
+    <div class="card">
+      <h3>4. 店舗公式告知・X示唆（スローガン・新装等）別の実績（全日程合算）</h3>
+      <p class="store-meta">店舗公式アカウントの投稿・スローガン・新装告知ワード別の総合実績</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>名称（全日程合算）</th>
+              <th class="num">開催回数</th>
+              <th class="num">台平均差枚</th>
+              <th class="num">加重出率</th>
+              <th class="num">勝率</th>
+              <th class="num">+2000枚超</th>
+              <th>好調機種傾向（3台以上稼働）</th>
+            </tr>
+          </thead>
+          <tbody>
+        <tr>
+          <td><strong>全店合同賞品陳列開始 77th記念手ぬぐい</strong></td>
+          <td class="num">1回<span class="sub-num">（特日0）</span></td>
+          <td class="num cell-hot"><span class="val-plus">+338枚</span></td>
+          <td class="num"><span class="val-plus">104.42%</span></td>
+          <td class="num">40.6%</td>
+          <td class="num">39.0台</td>
+          <td>スマスロ モンスターハンターライズ:サンブレイク (+2,376枚/1回) / スマスロ とある魔術の禁書目録2 (+2,103枚/1回)</td>
+        </tr>
+        
+        <tr>
+          <td><strong>LET&#x27;S PLAY</strong></td>
+          <td class="num">1回<span class="sub-num">（特日1）</span></td>
+          <td class="num cell-hot"><span class="val-plus">+359枚</span></td>
+          <td class="num"><span class="val-plus">102.71%</span></td>
+          <td class="num">42.0%</td>
+          <td class="num">54.0台</td>
+          <td>スマスロ 甲鉄城のカバネリ 海門決戦 (+5,228枚/1回) / L虚構推理 (+4,823枚/1回)</td>
+        </tr>
+        
+        <tr>
+          <td><strong>当社オリジナル賞品陳列開始</strong></td>
+          <td class="num">2回<span class="sub-num">（特日1）</span></td>
+          <td class="num cell-hot"><span class="val-plus">+313枚</span></td>
+          <td class="num"><span class="val-plus">102.42%</span></td>
+          <td class="num">39.7%</td>
+          <td class="num">52.0台</td>
+          <td>Lパチスロ彼女、お借りします (+2,757枚/1回) / L戦国乙女5 業火を穿つ宿焔の双刃 (+2,518枚/2回)</td>
+        </tr>
+        
+        <tr>
+          <td><strong>やすだ創業日 77周年 〜Since 1949.10.8〜</strong></td>
+          <td class="num">1回<span class="sub-num">（特日0）</span></td>
+          <td class="num cell-hot"><span class="val-plus">+265枚</span></td>
+          <td class="num"><span class="val-plus">102.16%</span></td>
+          <td class="num">39.6%</td>
+          <td class="num">46.0台</td>
+          <td>L東京喰種 (+6,099枚/1回) / スマスロ モンスターハンターライズ:サンブレイク (+2,521枚/1回)</td>
+        </tr>
+        
+        <tr>
+          <td><strong>緊急オンライン抽選</strong></td>
+          <td class="num">1回<span class="sub-num">（特日1）</span></td>
+          <td class="num cell-hot"><span class="val-plus">+312枚</span></td>
+          <td class="num"><span class="val-plus">102.08%</span></td>
+          <td class="num">39.0%</td>
+          <td class="num">54.0台</td>
+          <td>L無職転生～異世界行ったら本気だす～ (+4,023枚/1回) / Lパチスロ彼女、お借りします (+3,370枚/1回)</td>
+        </tr>
+        
+        <tr>
+          <td><strong>周年月間</strong></td>
+          <td class="num">1回<span class="sub-num">（特日0）</span></td>
+          <td class="num cell-warm"><span class="val-plus">+99枚</span></td>
+          <td class="num"><span class="val-plus">101.89%</span></td>
+          <td class="num">40.7%</td>
+          <td class="num">24.0台</td>
+          <td>Lパチスロ彼女、お借りします (+2,503枚/1回) / L青春ブタ野郎はバニーガール先輩の夢を見ない (+2,433枚/1回)</td>
+        </tr>
+        
+        <tr>
+          <td><strong>49th 周年日 ANNIVERSARY DAY 〜since 1977.9.10〜</strong></td>
+          <td class="num">1回<span class="sub-num">（特日0）</span></td>
+          <td class="num cell-hot"><span class="val-plus">+297枚</span></td>
+          <td class="num"><span class="val-plus">101.65%</span></td>
+          <td class="num">40.8%</td>
+          <td class="num">57.0台</td>
+          <td>スマスロ マギアレコード 魔法少女まどか☆マギカ外伝 (+6,150枚/1回) / スマスロ北斗の拳 転生の章2 (+4,430枚/1回)</td>
+        </tr>
+        
+        <tr>
+          <td><strong>全店合同賞品陳列開始 77th記念マグカップ</strong></td>
+          <td class="num">1回<span class="sub-num">（特日1）</span></td>
+          <td class="num cell-hot"><span class="val-plus">+283枚</span></td>
+          <td class="num"><span class="val-plus">101.64%</span></td>
+          <td class="num">40.9%</td>
+          <td class="num">61.0台</td>
+          <td>L ToLOVEるダークネス TRANCE ver.8.7 (+5,067枚/1回) / L無職転生～異世界行ったら本気だす～ (+3,503枚/1回)</td>
+        </tr>
+        
+        <tr>
+          <td><strong>LET&#x27;S ディスPLAY</strong></td>
+          <td class="num">8回<span class="sub-num">（特日4）</span></td>
+          <td class="num cell-hot"><span class="val-plus">+169枚</span></td>
+          <td class="num"><span class="val-plus">101.54%</span></td>
+          <td class="num">37.8%</td>
+          <td class="num">40.5台</td>
+          <td>L戦国乙女5 業火を穿つ宿焔の双刃 (+1,346枚/8回) / スマスロ スーパーブラックジャック (+1,279枚/6回)</td>
+        </tr>
+        
+        <tr>
+          <td><strong>合同オンライン抽選</strong></td>
+          <td class="num">3回<span class="sub-num">（特日0）</span></td>
+          <td class="num cell-hot"><span class="val-plus">+223枚</span></td>
+          <td class="num"><span class="val-plus">101.52%</span></td>
+          <td class="num">40.7%</td>
+          <td class="num">53.7台</td>
+          <td>スマスロ マギアレコード 魔法少女まどか☆マギカ外伝 (+2,183枚/3回) / L東京喰種 (+1,943枚/3回)</td>
+        </tr>
+        
+        <tr>
+          <td><strong>合同オンライン抽選期間開始</strong></td>
+          <td class="num">1回<span class="sub-num">（特日0）</span></td>
+          <td class="num cell-hot"><span class="val-plus">+101枚</span></td>
+          <td class="num"><span class="val-plus">101.49%</span></td>
+          <td class="num">36.9%</td>
+          <td class="num">21.0台</td>
+          <td>真打 吉宗 (+2,942枚/1回) / L邪神ちゃんドロップキック (+2,674枚/1回)</td>
+        </tr>
+        
+        <tr>
+          <td><strong>当社オリジナルキャラクター賞品陳列開始</strong></td>
+          <td class="num">14回<span class="sub-num">（特日6）</span></td>
+          <td class="num cell-hot"><span class="val-plus">+133枚</span></td>
+          <td class="num"><span class="val-plus">101.27%</span></td>
+          <td class="num">36.7%</td>
+          <td class="num">39.9台</td>
+          <td>Lパチスロ炎炎ノ消防隊 (+1,390枚/9回) / スマスロ スーパーブラックジャック (+1,148枚/9回)</td>
+        </tr>
+        
+        <tr>
+          <td><strong>49th 周年月間 新章開幕 〜since 1977.9.10〜</strong></td>
+          <td class="num">1回<span class="sub-num">（特日0）</span></td>
+          <td class="num cell-warm"><span class="val-plus">+91枚</span></td>
+          <td class="num"><span class="val-plus">101.10%</span></td>
+          <td class="num">36.2%</td>
+          <td class="num">30.0台</td>
+          <td>スマスロモンキーターンV (+3,476枚/1回) / L戦国乙女5 業火を穿つ宿焔の双刃 (+2,007枚/1回)</td>
+        </tr>
+        
+        <tr>
+          <td><strong>周年月間ラストスパート</strong></td>
+          <td class="num">1回<span class="sub-num">（特日0）</span></td>
+          <td class="num cell-warm"><span class="val-plus">+42枚</span></td>
+          <td class="num">100.68%</td>
+          <td class="num">35.9%</td>
+          <td class="num">20.0台</td>
+          <td>戦国コレクション6 (+3,253枚/1回) / スマスロ 攻殻機動隊 (+2,110枚/1回)</td>
+        </tr>
+        
+        <tr>
+          <td><strong>YASUDA7＆9 創業月間 77周年 新装開店</strong></td>
+          <td class="num">1回<span class="sub-num">（特日0）</span></td>
+          <td class="num cell-warm"><span class="val-plus">+50枚</span></td>
+          <td class="num">100.64%</td>
+          <td class="num">38.5%</td>
+          <td class="num">30.0台</td>
+          <td>L虚構推理 (+4,860枚/1回) / Lパチスロからくりサーカス2 (+1,533枚/1回)</td>
+        </tr>
+        
+        <tr>
+          <td><strong>ヒカルの裏 一致団結</strong></td>
+          <td class="num">1回<span class="sub-num">（特日0）</span></td>
+          <td class="num cell-warm"><span class="val-plus">+94枚</span></td>
+          <td class="num">100.62%</td>
+          <td class="num">43.5%</td>
+          <td class="num">60.0台</td>
+          <td>L戦国乙女5 業火を穿つ宿焔の双刃 (+3,385枚/1回) / L ToLOVEるダークネス TRANCE ver.8.7 (+3,263枚/1回)</td>
+        </tr>
+        
+        <tr>
+          <td><strong>レッツディスPLAY</strong></td>
+          <td class="num">3回<span class="sub-num">（特日1）</span></td>
+          <td class="num cell-warm"><span class="val-plus">+34枚</span></td>
+          <td class="num">100.39%</td>
+          <td class="num">34.6%</td>
+          <td class="num">38.3台</td>
+          <td>Lパチスロ炎炎ノ消防隊2 (+2,333枚/3回) / Lパチスロ炎炎ノ消防隊 (+2,017枚/3回)</td>
+        </tr>
+        
+        <tr>
+          <td><strong>新装開店</strong></td>
+          <td class="num">11回<span class="sub-num">（特日1）</span></td>
+          <td class="num cell-warm"><span class="val-plus">+6枚</span></td>
+          <td class="num">100.08%</td>
+          <td class="num">33.4%</td>
+          <td class="num">27.8台</td>
+          <td>スマスロ 攻殻機動隊 (+1,180枚/11回) / スマスロ鉄拳6 (+670枚/7回)</td>
+        </tr>
+        
+        <tr>
+          <td><strong>ジャックル賞品陳列開始</strong></td>
+          <td class="num">2回<span class="sub-num">（特日0）</span></td>
+          <td class="num cell-warm"><span class="val-plus">+3枚</span></td>
+          <td class="num">100.02%</td>
+          <td class="num">35.3%</td>
+          <td class="num">38.0台</td>
+          <td>L戦国乙女5 業火を穿つ宿焔の双刃 (+2,258枚/2回) / Lパチスロ ゴジラ対エヴァンゲリオン2 (+1,318枚/1回)</td>
+        </tr>
+        
+        <tr>
+          <td><strong>当社オリジナル ジャックル賞品陳列開始</strong></td>
+          <td class="num">2回<span class="sub-num">（特日0）</span></td>
+          <td class="num cell-warm"><span class="val-plus">+1枚</span></td>
+          <td class="num">100.01%</td>
+          <td class="num">38.1%</td>
+          <td class="num">47.5台</td>
+          <td>スマスロ 攻殻機動隊 (+6,154枚/2回) / Lパチスロ革命機ヴァルヴレイヴ (+2,973枚/2回)</td>
+        </tr>
+        
+        <tr>
+          <td><strong>やすだ全店合同 双乱ノ刻</strong></td>
+          <td class="num">1回<span class="sub-num">（特日0）</span></td>
+          <td class="num "><span class="val-minus">-8枚</span></td>
+          <td class="num">99.94%</td>
+          <td class="num">36.0%</td>
+          <td class="num">42.0台</td>
+          <td>スマスロ マギアレコード 魔法少女まどか☆マギカ外伝 (+2,806枚/1回) / Lパチスロ かぐや様は告らせたい (+2,303枚/1回)</td>
+        </tr>
+        
+        <tr>
+          <td><strong>第36回 全国パチンコ・パチスロ ファン感謝デー</strong></td>
+          <td class="num">3回<span class="sub-num">（特日0）</span></td>
+          <td class="num "><span class="val-minus">-16枚</span></td>
+          <td class="num">99.81%</td>
+          <td class="num">32.6%</td>
+          <td class="num">29.7台</td>
+          <td>L魔法少女にあこがれて (+2,256枚/3回) / スマスロ モンスターハンターライズ (+1,200枚/3回)</td>
+        </tr>
+        
+        <tr>
+          <td><strong>全店合同賞品陳列開始</strong></td>
+          <td class="num">1回<span class="sub-num">（特日0）</span></td>
+          <td class="num "><span class="val-minus">-27枚</span></td>
+          <td class="num">99.77%</td>
+          <td class="num">34.0%</td>
+          <td class="num">41.0台</td>
+          <td>スマスロ スーパーブラックジャック (+2,213枚/1回) / スロット ソードアート・オンラインⅡ (+2,123枚/1回)</td>
+        </tr>
+        
+        <tr>
+          <td><strong>創業月間2ndステージ突入</strong></td>
+          <td class="num">1回<span class="sub-num">（特日0）</span></td>
+          <td class="num "><span class="val-minus">-27枚</span></td>
+          <td class="num">99.77%</td>
+          <td class="num">34.0%</td>
+          <td class="num">41.0台</td>
+          <td>スマスロ スーパーブラックジャック (+2,213枚/1回) / スロット ソードアート・オンラインⅡ (+2,123枚/1回)</td>
+        </tr>
+        
+        <tr>
+          <td><strong>第12回全関東パチンコ・パチスロ 夏のファン感謝デー</strong></td>
+          <td class="num">2回<span class="sub-num">（特日0）</span></td>
+          <td class="num "><span class="val-minus">-35枚</span></td>
+          <td class="num">99.66%</td>
+          <td class="num">34.2%</td>
+          <td class="num">34.0台</td>
+          <td>スマスロ鉄拳6 (+3,528枚/2回) / スマスロ モンスターハンターライズ (+3,113枚/2回)</td>
+        </tr>
+        
+        <tr>
+          <td><strong>シルバーウィーク</strong></td>
+          <td class="num">1回<span class="sub-num">（特日0）</span></td>
+          <td class="num "><span class="val-minus">-35枚</span></td>
+          <td class="num">99.66%</td>
+          <td class="num">38.4%</td>
+          <td class="num">43.0台</td>
+          <td>スマスロ とある魔術の禁書目録2 (+5,103枚/1回) / L青春ブタ野郎はバニーガール先輩の夢を見ない (+4,437枚/1回)</td>
+        </tr>
+        
+        <tr>
+          <td><strong>創業月間3rdステージ突入</strong></td>
+          <td class="num">1回<span class="sub-num">（特日0）</span></td>
+          <td class="num "><span class="val-minus">-37枚</span></td>
+          <td class="num">99.55%</td>
+          <td class="num">35.0%</td>
+          <td class="num">27.0台</td>
+          <td>L東京喰種 (+3,079枚/1回) / スマスロ 攻殻機動隊 (+2,500枚/1回)</td>
+        </tr>
+        
+        <tr>
+          <td><strong>ユニバーサル関連賞品陳列開始</strong></td>
+          <td class="num">1回<span class="sub-num">（特日0）</span></td>
+          <td class="num "><span class="val-minus">-64枚</span></td>
+          <td class="num"><span class="val-minus">99.24%</span></td>
+          <td class="num">32.3%</td>
+          <td class="num">32.0台</td>
+          <td>スロット ソードアート・オンラインⅡ (+3,625枚/1回) / スマスロ やじきた道中記参る！ (+2,120枚/1回)</td>
+        </tr>
+        
+        <tr>
+          <td><strong>やすだ創業月間 77周年</strong></td>
+          <td class="num">1回<span class="sub-num">（特日0）</span></td>
+          <td class="num "><span class="val-minus">-66枚</span></td>
+          <td class="num"><span class="val-minus">98.86%</span></td>
+          <td class="num">31.2%</td>
+          <td class="num">19.0台</td>
+          <td>L戦国乙女5 業火を穿つ宿焔の双刃 (+1,801枚/1回) / L戦国乙女４　戦乱に閃く炯眼の軍師 (+1,703枚/1回)</td>
+        </tr>
+        
+        <tr>
+          <td><strong>YASUDA創業月間 77周年</strong></td>
+          <td class="num">3回<span class="sub-num">（特日0）</span></td>
+          <td class="num cell-cold"><span class="val-minus">-136枚</span></td>
+          <td class="num"><span class="val-minus">98.83%</span></td>
+          <td class="num">35.2%</td>
+          <td class="num">41.3台</td>
+          <td>スマスロ やじきた道中記参る！ (+1,649枚/3回) / スマスロ マギアレコード 魔法少女まどか☆マギカ外伝 (+1,274枚/3回)</td>
+        </tr>
+        
+        <tr>
+          <td><strong>SANKYO関連賞品陳列開始</strong></td>
+          <td class="num">10回<span class="sub-num">（特日0）</span></td>
+          <td class="num cell-cold"><span class="val-minus">-112枚</span></td>
+          <td class="num"><span class="val-minus">98.61%</span></td>
+          <td class="num">34.0%</td>
+          <td class="num">28.9台</td>
+          <td>L聖闘士星矢 黄金十二宮 (+830枚/2回) / スマスロ スーパーブラックジャック (+712枚/4回)</td>
+        </tr>
+        
+        <tr>
+          <td><strong>YASUDA創業 77周年月間</strong></td>
+          <td class="num">1回<span class="sub-num">（特日0）</span></td>
+          <td class="num "><span class="val-minus">-82枚</span></td>
+          <td class="num"><span class="val-minus">98.61%</span></td>
+          <td class="num">33.1%</td>
+          <td class="num">23.0台</td>
+          <td>スマスロ モンスターハンターライズ (+4,080枚/1回) / L青春ブタ野郎はバニーガール先輩の夢を見ない (+2,093枚/1回)</td>
+        </tr>
+        
+        <tr>
+          <td><strong>YASUDA7×9 49周年 新章開幕 〜since 1977.9.10〜</strong></td>
+          <td class="num">2回<span class="sub-num">（特日0）</span></td>
+          <td class="num "><span class="val-minus">-95枚</span></td>
+          <td class="num"><span class="val-minus">98.51%</span></td>
+          <td class="num">33.5%</td>
+          <td class="num">28.0台</td>
+          <td>スマスロ鉄拳6 (+4,260枚/1回) / 戦国コレクション6 (+835枚/2回)</td>
+        </tr>
+        
+        <tr>
+          <td><strong>山佐賞品陳列開始</strong></td>
+          <td class="num">1回<span class="sub-num">（特日0）</span></td>
+          <td class="num cell-cold"><span class="val-minus">-157枚</span></td>
+          <td class="num"><span class="val-minus">97.92%</span></td>
+          <td class="num">32.3%</td>
+          <td class="num">29.0台</td>
+          <td>Lアズールレーン THE ANIMATION (+1,497枚/1回) / L戦国乙女5 業火を穿つ宿焔の双刃 (+1,198枚/1回)</td>
+        </tr>
+        
+        <tr>
+          <td><strong>やすだ賞品紹介</strong></td>
+          <td class="num">1回<span class="sub-num">（特日0）</span></td>
+          <td class="num cell-cold"><span class="val-minus">-168枚</span></td>
+          <td class="num"><span class="val-minus">97.76%</span></td>
+          <td class="num">30.7%</td>
+          <td class="num">24.0台</td>
+          <td>L ToLOVEるダークネス TRANCE ver.8.7 (+2,090枚/1回) / スマスロモンキーターンV (+1,451枚/1回)</td>
+        </tr>
+        
+        <tr>
+          <td><strong>賞品陳列開始 ヤンクルパワードリンクV</strong></td>
+          <td class="num">1回<span class="sub-num">（特日0）</span></td>
+          <td class="num cell-cold"><span class="val-minus">-168枚</span></td>
+          <td class="num"><span class="val-minus">97.76%</span></td>
+          <td class="num">30.7%</td>
+          <td class="num">24.0台</td>
+          <td>L ToLOVEるダークネス TRANCE ver.8.7 (+2,090枚/1回) / スマスロモンキーターンV (+1,451枚/1回)</td>
+        </tr>
+        
+        <tr>
+          <td><strong>YASUDA7＆9 新装開店</strong></td>
+          <td class="num">1回<span class="sub-num">（特日0）</span></td>
+          <td class="num cell-cold"><span class="val-minus">-201枚</span></td>
+          <td class="num"><span class="val-minus">97.66%</span></td>
+          <td class="num">29.4%</td>
+          <td class="num">25.0台</td>
+          <td>Lパチスロからくりサーカス2 (+2,347枚/1回) / スマスロ リコリス・リコイル (+1,404枚/1回)</td>
+        </tr>
+        
+        <tr>
+          <td><strong>10.31 フィナーレ 全店合同総付景品 77thオリジナルハンドタオル配布予定</strong></td>
+          <td class="num">1回<span class="sub-num">（特日0）</span></td>
+          <td class="num cell-cold"><span class="val-minus">-372枚</span></td>
+          <td class="num"><span class="val-minus">96.61%</span></td>
+          <td class="num">27.7%</td>
+          <td class="num">33.0台</td>
+          <td>スマスロ 東京リベンジャーズ (+5,263枚/1回) / Lパチスロ かぐや様は告らせたい (+3,610枚/1回)</td>
+        </tr>
+        
+        <tr>
+          <td><strong>創業月間</strong></td>
+          <td class="num">1回<span class="sub-num">（特日0）</span></td>
+          <td class="num cell-cold"><span class="val-minus">-372枚</span></td>
+          <td class="num"><span class="val-minus">96.61%</span></td>
+          <td class="num">27.7%</td>
+          <td class="num">33.0台</td>
+          <td>スマスロ 東京リベンジャーズ (+5,263枚/1回) / Lパチスロ かぐや様は告らせたい (+3,610枚/1回)</td>
+        </tr>
+        
+        <tr>
+          <td><strong>創業月間ラストスパート</strong></td>
+          <td class="num">1回<span class="sub-num">（特日0）</span></td>
+          <td class="num cell-cold"><span class="val-minus">-269枚</span></td>
+          <td class="num"><span class="val-minus">95.61%</span></td>
+          <td class="num">31.5%</td>
+          <td class="num">14.0台</td>
+          <td>Lパチスロうみねこのなく頃に2 (+724枚/1回) / Lパチスロ炎炎ノ消防隊2 (+676枚/1回)</td>
+        </tr>
+        
+        <tr>
+          <td><strong>合同オンライン抽選開始</strong></td>
+          <td class="num">1回<span class="sub-num">（特日0）</span></td>
+          <td class="num cell-cold"><span class="val-minus">-348枚</span></td>
+          <td class="num"><span class="val-minus">95.47%</span></td>
+          <td class="num">27.3%</td>
+          <td class="num">16.0台</td>
+          <td>スマスロ モンスターハンターライズ (+4,256枚/1回) / いざ！番長 (+1,110枚/1回)</td>
+        </tr>
+        </tbody>
+        </table>
+      </div>
+    </div>
+    
+    <div class="card">
+      <h3>5. 複数日開催イベントの「日目別（初日〜最終日）」推移</h3>
+      <p class="store-meta">2日目・3日目・最終日などの表記があるイベントについて、初日（無印含む）からの日次ごとの強弱を比較</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>区分</th>
+              <th>イベント名</th>
+              <th>開催日次</th>
+              <th class="num">回数</th>
+              <th class="num">台平均差枚</th>
+              <th class="num">加重出率</th>
+              <th class="num">勝率</th>
+              <th class="num">+2000枚超</th>
+              <th>好調機種傾向</th>
+            </tr>
+          </thead>
+          <tbody>
+        <tr>
+          <td><span class="station-badge" style="margin:0;">店舗告知</span></td>
+          <td><strong>シルバーウィーク</strong></td>
+          <td><span class="tag">最終日</span></td>
+          <td class="num">1回<span class="sub-num">（特日0）</span></td>
+          <td class="num "><span class="val-minus">-35枚</span></td>
+          <td class="num">99.66%</td>
+          <td class="num">38.4%</td>
+          <td class="num">43.0台</td>
+          <td>スマスロ とある魔術の禁書目録2 (+5,103枚/1回) / L青春ブタ野郎はバニーガール先輩の夢を見ない (+4,437枚/1回)</td>
+        </tr>
+        
+        <tr>
+          <td><span class="station-badge" style="margin:0;">店舗告知</span></td>
+          <td><strong>創業月間</strong></td>
+          <td><span class="tag">最終日</span></td>
+          <td class="num">1回<span class="sub-num">（特日0）</span></td>
+          <td class="num cell-cold"><span class="val-minus">-372枚</span></td>
+          <td class="num"><span class="val-minus">96.61%</span></td>
+          <td class="num">27.7%</td>
+          <td class="num">33.0台</td>
+          <td>スマスロ 東京リベンジャーズ (+5,263枚/1回) / Lパチスロ かぐや様は告らせたい (+3,610枚/1回)</td>
+        </tr>
+        
+        <tr>
+          <td><span class="station-badge" style="margin:0;">店舗告知</span></td>
+          <td><strong>周年月間</strong></td>
+          <td><span class="tag">最終日</span></td>
+          <td class="num">1回<span class="sub-num">（特日0）</span></td>
+          <td class="num cell-warm"><span class="val-plus">+99枚</span></td>
+          <td class="num"><span class="val-plus">101.89%</span></td>
+          <td class="num">40.7%</td>
+          <td class="num">24.0台</td>
+          <td>Lパチスロ彼女、お借りします (+2,503枚/1回) / L青春ブタ野郎はバニーガール先輩の夢を見ない (+2,433枚/1回)</td>
+        </tr>
+        
+        <tr>
+          <td><span class="station-badge" style="margin:0;">店舗告知</span></td>
+          <td><strong>新装開店</strong></td>
+          <td><span class="tag">1日目(無印・初日)</span></td>
+          <td class="num">9回<span class="sub-num">（特日1）</span></td>
+          <td class="num "><span class="val-minus">-15枚</span></td>
+          <td class="num">99.80%</td>
+          <td class="num">32.7%</td>
+          <td class="num">25.9台</td>
+          <td>スマスロ鉄拳6 (+821枚/6回) / L無職転生～異世界行ったら本気だす～ (+624枚/4回)</td>
+        </tr>
+        
+        <tr>
+          <td><span class="station-badge" style="margin:0;">店舗告知</span></td>
+          <td><strong>新装開店</strong></td>
+          <td><span class="tag">2日目</span></td>
+          <td class="num">2回<span class="sub-num">（特日0）</span></td>
+          <td class="num cell-hot"><span class="val-plus">+100枚</span></td>
+          <td class="num"><span class="val-plus">101.02%</span></td>
+          <td class="num">36.4%</td>
+          <td class="num">36.5台</td>
+          <td>スマスロ 攻殻機動隊 (+4,189枚/2回) / Lパチスロ革命機ヴァルヴレイヴ (+2,333枚/1回)</td>
+        </tr>
+        </tbody>
+        </table>
+      </div>
+    </div>
+    
+            <div class="card">
+              <h3>6. 「おすすめ機種」指定時の対象機種実績</h3>
+              <p class="store-meta">店舗・店長のおすすめ機種に指定された日の対象機種のみの加重平均成績</p>
+              <div class="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>指定機種名</th>
+                      <th class="num">指定日数</th>
+                      <th class="num">対象台平均差枚</th>
+                      <th class="num">G数加重出率</th>
+                      <th class="num">対象台勝率</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                <tr>
+                  <td><strong>ヴァルヴレイヴ2</strong></td>
+                  <td class="num">7日</td>
+                  <td class="num cell-hot"><span class="val-plus">+684枚</span></td>
+                  <td class="num"><span class="val-plus">104.99%</span></td>
+                  <td class="num">42.7%</td>
+                </tr>
+                
+                <tr>
+                  <td><strong>東京喰種</strong></td>
+                  <td class="num">12日</td>
+                  <td class="num cell-hot"><span class="val-plus">+417枚</span></td>
+                  <td class="num"><span class="val-plus">103.42%</span></td>
+                  <td class="num">43.6%</td>
+                </tr>
+                
+                <tr>
+                  <td><strong>戦国乙女5</strong></td>
+                  <td class="num">111日</td>
+                  <td class="num cell-hot"><span class="val-plus">+306枚</span></td>
+                  <td class="num"><span class="val-plus">102.08%</span></td>
+                  <td class="num">41.2%</td>
+                </tr>
+                
+                <tr>
+                  <td><strong>リコリス・リコイル</strong></td>
+                  <td class="num">68日</td>
+                  <td class="num cell-warm"><span class="val-plus">+17枚</span></td>
+                  <td class="num">100.14%</td>
+                  <td class="num">38.2%</td>
+                </tr>
+                </tbody>
+                </table>
+              </div>
+            </div>
+            
+        <div class="card">
+          <h3>7. 直近30営業日の日別営業レポート</h3>
+          <p class="store-meta">横スクロールで取材・店長ポスト・店舗告知・おすすめ機種の履歴を確認できます</p>
+          <div class="table-wrap">
+            <table class="report-table">
+              <thead>
+                <tr>
+                  <th>日付</th>
+                  <th>曜</th>
+                  <th>特定日区分</th>
+                  <th class="num">稼働台</th>
+                  <th class="num">平均G数</th>
+                  <th class="num">総差枚</th>
+                  <th class="num">平均差枚</th>
+                  <th class="num">加重出率</th>
+                  <th class="num">勝率</th>
+                  <th class="num">2000超</th>
+                  <th>媒体取材</th>
+                  <th>店長・店舗X告知</th>
+                  <th>おすすめ機種</th>
+                </tr>
+              </thead>
+              <tbody>
+            <tr>
+              <td class="nowrap">2026-11-21</td>
+              <td class="center">土</td>
+              <td class="nowrap">通常日(その他)</td>
+              <td class="num">254台</td>
+              <td class="num">4,241G</td>
+              <td class="num"><span class="val-plus">+63,070枚</span></td>
+              <td class="num cell-hot"><span class="val-plus">+248枚</span></td>
+              <td class="num"><span class="val-plus">101.95%</span></td>
+              <td class="num">39.8%</td>
+              <td class="num">53</td>
+              <td>全国一斉 豪砲取材</td>
+              <td>—</td>
+              <td>東京喰種 / ソードアート・オンラインⅡ/北斗の拳/モンキーターン5</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-11-20</td>
+              <td class="center">金</td>
+              <td class="nowrap">通常日(その他)</td>
+              <td class="num">211台</td>
+              <td class="num">1,659G</td>
+              <td class="num"><span class="val-plus">+22,290枚</span></td>
+              <td class="num cell-hot"><span class="val-plus">+106枚</span></td>
+              <td class="num"><span class="val-plus">102.12%</span></td>
+              <td class="num">35.5%</td>
+              <td class="num">20</td>
+              <td>—</td>
+              <td>—</td>
+              <td>真打吉宗 / 戦国乙女5 / カバネリ海門 / リコリス・リコイル</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-11-19</td>
+              <td class="center">木</td>
+              <td class="nowrap">通常日(その他)</td>
+              <td class="num">222台</td>
+              <td class="num">1,809G</td>
+              <td class="num"><span class="val-minus">-26,460枚</span></td>
+              <td class="num cell-cold"><span class="val-minus">-119枚</span></td>
+              <td class="num"><span class="val-minus">97.80%</span></td>
+              <td class="num">27.9%</td>
+              <td class="num">23</td>
+              <td>—</td>
+              <td>—</td>
+              <td>真打吉宗 / 戦国乙女5 / カバネリ海門 / リコリス・リコイル</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-11-18</td>
+              <td class="center">水</td>
+              <td class="nowrap">通常日(その他)</td>
+              <td class="num">198台</td>
+              <td class="num">2,015G</td>
+              <td class="num"><span class="val-minus">-36,150枚</span></td>
+              <td class="num cell-cold"><span class="val-minus">-183枚</span></td>
+              <td class="num"><span class="val-minus">96.98%</span></td>
+              <td class="num">28.3%</td>
+              <td class="num">19</td>
+              <td>—</td>
+              <td>当社オリジナルキャラクター賞品陳列開始</td>
+              <td>真打吉宗 / 戦国乙女5 / カバネリ海門 / リコリス・リコイル</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-11-17</td>
+              <td class="center">火</td>
+              <td class="nowrap">7のつく日</td>
+              <td class="num">255台</td>
+              <td class="num">4,433G</td>
+              <td class="num"><span class="val-minus">-46,230枚</span></td>
+              <td class="num cell-cold"><span class="val-minus">-181枚</span></td>
+              <td class="num"><span class="val-minus">98.64%</span></td>
+              <td class="num">33.3%</td>
+              <td class="num">44</td>
+              <td>アナスロ調査班 スタッフ来店取材</td>
+              <td>—</td>
+              <td>真打吉宗 / 戦国乙女5 / カバネリ海門 / リコリス・リコイル</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-11-16</td>
+              <td class="center">月</td>
+              <td class="nowrap">通常日(その他)</td>
+              <td class="num">220台</td>
+              <td class="num">1,773G</td>
+              <td class="num"><span class="val-plus">+25,130枚</span></td>
+              <td class="num cell-hot"><span class="val-plus">+114枚</span></td>
+              <td class="num"><span class="val-plus">102.15%</span></td>
+              <td class="num">32.3%</td>
+              <td class="num">26</td>
+              <td>—</td>
+              <td>新装開店</td>
+              <td>真打吉宗 / 戦国乙女5 / カバネリ海門 / リコリス・リコイル</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-11-15</td>
+              <td class="center">日</td>
+              <td class="nowrap">通常日(その他)</td>
+              <td class="num">245台</td>
+              <td class="num">2,689G</td>
+              <td class="num"><span class="val-minus">-12,620枚</span></td>
+              <td class="num "><span class="val-minus">-52枚</span></td>
+              <td class="num"><span class="val-minus">99.36%</span></td>
+              <td class="num">31.8%</td>
+              <td class="num">29</td>
+              <td>—</td>
+              <td>SANKYO関連賞品陳列開始 / 第36回 全国パチンコ・パチスロ ファン感謝デー</td>
+              <td>真打吉宗 / 戦国乙女5 / カバネリ海門 / リコリス・リコイル</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-11-14</td>
+              <td class="center">土</td>
+              <td class="nowrap">通常日(その他)</td>
+              <td class="num">252台</td>
+              <td class="num">3,623G</td>
+              <td class="num"><span class="val-plus">+24,560枚</span></td>
+              <td class="num cell-warm"><span class="val-plus">+97枚</span></td>
+              <td class="num">100.90%</td>
+              <td class="num">35.7%</td>
+              <td class="num">41</td>
+              <td>捉取材 ＜I ♥ BUKURO＞ 5回目の開催</td>
+              <td>第36回 全国パチンコ・パチスロ ファン感謝デー</td>
+              <td>真打吉宗 / 戦国乙女5 / カバネリ海門 / リコリス・リコイル</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-11-13</td>
+              <td class="center">金</td>
+              <td class="nowrap">通常日(その他)</td>
+              <td class="num">229台</td>
+              <td class="num">1,850G</td>
+              <td class="num"><span class="val-minus">-23,440枚</span></td>
+              <td class="num cell-cold"><span class="val-minus">-102枚</span></td>
+              <td class="num"><span class="val-minus">98.16%</span></td>
+              <td class="num">30.1%</td>
+              <td class="num">19</td>
+              <td>—</td>
+              <td>第36回 全国パチンコ・パチスロ ファン感謝デー</td>
+              <td>真打吉宗 / 戦国乙女5 / カバネリ海門 / リコリス・リコイル</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-11-12</td>
+              <td class="center">木</td>
+              <td class="nowrap">通常日(その他)</td>
+              <td class="num">221台</td>
+              <td class="num">1,770G</td>
+              <td class="num"><span class="val-minus">-30,220枚</span></td>
+              <td class="num cell-cold"><span class="val-minus">-137枚</span></td>
+              <td class="num"><span class="val-minus">97.43%</span></td>
+              <td class="num">30.8%</td>
+              <td class="num">17</td>
+              <td>—</td>
+              <td>—</td>
+              <td>真打吉宗 / 戦国乙女5 / カバネリ海門 / リコリス・リコイル</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-11-11</td>
+              <td class="center">水</td>
+              <td class="nowrap">通常日(その他)</td>
+              <td class="num">254台</td>
+              <td class="num">3,994G</td>
+              <td class="num"><span class="val-plus">+32,450枚</span></td>
+              <td class="num cell-hot"><span class="val-plus">+128枚</span></td>
+              <td class="num"><span class="val-plus">101.07%</span></td>
+              <td class="num">34.3%</td>
+              <td class="num">43</td>
+              <td>全店合同取材 双乱ノ刻 ＆ ヒカルの裏 一致団結</td>
+              <td>ジャックル賞品陳列開始</td>
+              <td>真打吉宗 / 戦国乙女5 / カバネリ海門 / リコリス・リコイル</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-11-10</td>
+              <td class="center">火</td>
+              <td class="nowrap">通常日(その他)</td>
+              <td class="num">211台</td>
+              <td class="num">1,906G</td>
+              <td class="num"><span class="val-plus">+32,790枚</span></td>
+              <td class="num cell-hot"><span class="val-plus">+155枚</span></td>
+              <td class="num"><span class="val-plus">102.72%</span></td>
+              <td class="num">36.5%</td>
+              <td class="num">28</td>
+              <td>オフミー半赫取材</td>
+              <td>—</td>
+              <td>マイジャグラーV・VI / 戦国乙女5 / リコリス・リコイル</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-11-09</td>
+              <td class="center">月</td>
+              <td class="nowrap">通常日(その他)</td>
+              <td class="num">227台</td>
+              <td class="num">1,729G</td>
+              <td class="num"><span class="val-minus">-2,790枚</span></td>
+              <td class="num "><span class="val-minus">-12枚</span></td>
+              <td class="num">99.76%</td>
+              <td class="num">29.5%</td>
+              <td class="num">17</td>
+              <td>—</td>
+              <td>新装開店</td>
+              <td>マイジャグラーV・VI / 戦国乙女5 / リコリス・リコイル</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-11-08</td>
+              <td class="center">日</td>
+              <td class="nowrap">通常日(その他)</td>
+              <td class="num">239台</td>
+              <td class="num">2,896G</td>
+              <td class="num"><span class="val-minus">-59,690枚</span></td>
+              <td class="num cell-cold"><span class="val-minus">-250枚</span></td>
+              <td class="num"><span class="val-minus">97.13%</span></td>
+              <td class="num">30.5%</td>
+              <td class="num">29</td>
+              <td>—</td>
+              <td>—</td>
+              <td>マイジャグラーV・VI / 戦国乙女5 / リコリス・リコイル</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-11-07</td>
+              <td class="center">土</td>
+              <td class="nowrap">7のつく日</td>
+              <td class="num">255台</td>
+              <td class="num">5,767G</td>
+              <td class="num"><span class="val-plus">+78,040枚</span></td>
+              <td class="num cell-hot"><span class="val-plus">+306枚</span></td>
+              <td class="num"><span class="val-plus">101.77%</span></td>
+              <td class="num">39.2%</td>
+              <td class="num">54</td>
+              <td>アナスロ調査班 スタッフ来店取材</td>
+              <td>—</td>
+              <td>マイジャグラーV・VI / 戦国乙女5 / リコリス・リコイル</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-11-06</td>
+              <td class="center">金</td>
+              <td class="nowrap">通常日(その他)</td>
+              <td class="num">225台</td>
+              <td class="num">1,938G</td>
+              <td class="num"><span class="val-minus">-21,180枚</span></td>
+              <td class="num "><span class="val-minus">-94枚</span></td>
+              <td class="num"><span class="val-minus">98.38%</span></td>
+              <td class="num">34.2%</td>
+              <td class="num">16</td>
+              <td>—</td>
+              <td>—</td>
+              <td>マイジャグラーV・VI / 戦国乙女5 / リコリス・リコイル</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-11-05</td>
+              <td class="center">木</td>
+              <td class="nowrap">通常日(その他)</td>
+              <td class="num">231台</td>
+              <td class="num">2,168G</td>
+              <td class="num"><span class="val-minus">-7,840枚</span></td>
+              <td class="num "><span class="val-minus">-34枚</span></td>
+              <td class="num"><span class="val-minus">99.48%</span></td>
+              <td class="num">35.5%</td>
+              <td class="num">28</td>
+              <td>—</td>
+              <td>SANKYO関連賞品陳列開始</td>
+              <td>マイジャグラーV・VI / 戦国乙女5 / リコリス・リコイル</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-11-04</td>
+              <td class="center">水</td>
+              <td class="nowrap">通常日(その他)</td>
+              <td class="num">226台</td>
+              <td class="num">1,841G</td>
+              <td class="num"><span class="val-minus">-39,690枚</span></td>
+              <td class="num cell-cold"><span class="val-minus">-176枚</span></td>
+              <td class="num"><span class="val-minus">96.82%</span></td>
+              <td class="num">29.2%</td>
+              <td class="num">21</td>
+              <td>—</td>
+              <td>—</td>
+              <td>マイジャグラーV・VI / 戦国乙女5 / リコリス・リコイル</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-11-03</td>
+              <td class="center">火</td>
+              <td class="nowrap">通常日(その他)</td>
+              <td class="num">255台</td>
+              <td class="num">4,549G</td>
+              <td class="num"><span class="val-minus">-56,360枚</span></td>
+              <td class="num cell-cold"><span class="val-minus">-221枚</span></td>
+              <td class="num"><span class="val-minus">98.38%</span></td>
+              <td class="num">37.6%</td>
+              <td class="num">46</td>
+              <td>—</td>
+              <td>当社オリジナル ジャックル賞品陳列開始</td>
+              <td>マイジャグラーV・VI / 戦国乙女5 / リコリス・リコイル</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-11-02</td>
+              <td class="center">月</td>
+              <td class="nowrap">通常日(その他)</td>
+              <td class="num">235台</td>
+              <td class="num">2,867G</td>
+              <td class="num"><span class="val-minus">-47,280枚</span></td>
+              <td class="num cell-cold"><span class="val-minus">-201枚</span></td>
+              <td class="num"><span class="val-minus">97.66%</span></td>
+              <td class="num">29.4%</td>
+              <td class="num">25</td>
+              <td>—</td>
+              <td>YASUDA7＆9 新装開店</td>
+              <td>マイジャグラーV・VI / 戦国乙女5 / リコリス・リコイル / カバネリ海門</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-11-01</td>
+              <td class="center">日</td>
+              <td class="nowrap">通常日(その他)</td>
+              <td class="num">255台</td>
+              <td class="num">4,153G</td>
+              <td class="num"><span class="val-minus">-124,330枚</span></td>
+              <td class="num cell-cold"><span class="val-minus">-488枚</span></td>
+              <td class="num"><span class="val-minus">96.09%</span></td>
+              <td class="num">31.8%</td>
+              <td class="num">31</td>
+              <td>やすだ合同取材W開催 始まりノ刻 ＆ ヒカルの一挙両得</td>
+              <td>—</td>
+              <td>マイジャグラーV・VI / 戦国乙女5 / リコリス・リコイル / カバネリ海門</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-10-31</td>
+              <td class="center">土</td>
+              <td class="nowrap">通常日(その他)</td>
+              <td class="num">253台</td>
+              <td class="num">3,651G</td>
+              <td class="num"><span class="val-minus">-94,050枚</span></td>
+              <td class="num cell-cold"><span class="val-minus">-372枚</span></td>
+              <td class="num"><span class="val-minus">96.61%</span></td>
+              <td class="num">27.7%</td>
+              <td class="num">33</td>
+              <td>—</td>
+              <td>創業月間(最終日) / 10.31 フィナーレ 全店合同総付景品 77thオリジナルハンドタオル配布予定</td>
+              <td>東京喰種 / 戦国乙女5 / カバネリ海門 / リコリス・リコイル</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-10-30</td>
+              <td class="center">金</td>
+              <td class="nowrap">通常日(その他)</td>
+              <td class="num">240台</td>
+              <td class="num">2,029G</td>
+              <td class="num"><span class="val-plus">+7,970枚</span></td>
+              <td class="num cell-warm"><span class="val-plus">+33枚</span></td>
+              <td class="num">100.55%</td>
+              <td class="num">33.3%</td>
+              <td class="num">26</td>
+              <td>—</td>
+              <td>—</td>
+              <td>東京喰種 / 戦国乙女5 / カバネリ海門 / リコリス・リコイル</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-10-29</td>
+              <td class="center">木</td>
+              <td class="nowrap">通常日(その他)</td>
+              <td class="num">222台</td>
+              <td class="num">2,046G</td>
+              <td class="num"><span class="val-minus">-59,790枚</span></td>
+              <td class="num cell-cold"><span class="val-minus">-269枚</span></td>
+              <td class="num"><span class="val-minus">95.61%</span></td>
+              <td class="num">31.5%</td>
+              <td class="num">14</td>
+              <td>—</td>
+              <td>創業月間ラストスパート</td>
+              <td>東京喰種 / 戦国乙女5 / カバネリ海門 / リコリス・リコイル</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-10-28</td>
+              <td class="center">水</td>
+              <td class="nowrap">通常日(その他)</td>
+              <td class="num">236台</td>
+              <td class="num">1,834G</td>
+              <td class="num"><span class="val-minus">-70,570枚</span></td>
+              <td class="num cell-cold"><span class="val-minus">-299枚</span></td>
+              <td class="num"><span class="val-minus">94.57%</span></td>
+              <td class="num">28.8%</td>
+              <td class="num">15</td>
+              <td>—</td>
+              <td>—</td>
+              <td>東京喰種 / 戦国乙女5 / カバネリ海門 / リコリス・リコイル</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-10-27</td>
+              <td class="center">火</td>
+              <td class="nowrap">7のつく日</td>
+              <td class="num">236台</td>
+              <td class="num">4,229G</td>
+              <td class="num"><span class="val-plus">+128,350枚</span></td>
+              <td class="num cell-hot"><span class="val-plus">+544枚</span></td>
+              <td class="num"><span class="val-plus">104.29%</span></td>
+              <td class="num">42.4%</td>
+              <td class="num">54</td>
+              <td>アナスロ調査班 スタッフ来店取材</td>
+              <td>当社オリジナル賞品陳列開始 / LET&#x27;S ディスPLAY</td>
+              <td>東京喰種 / 戦国乙女5 / カバネリ海門 / リコリス・リコイル</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-10-26</td>
+              <td class="center">月</td>
+              <td class="nowrap">通常日(その他)</td>
+              <td class="num">241台</td>
+              <td class="num">2,256G</td>
+              <td class="num"><span class="val-plus">+24,290枚</span></td>
+              <td class="num cell-hot"><span class="val-plus">+101枚</span></td>
+              <td class="num"><span class="val-plus">101.49%</span></td>
+              <td class="num">36.9%</td>
+              <td class="num">21</td>
+              <td>—</td>
+              <td>新装開店 / 合同オンライン抽選期間開始</td>
+              <td>東京喰種 / 戦国乙女5 / カバネリ海門 / リコリス・リコイル</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-10-25</td>
+              <td class="center">日</td>
+              <td class="nowrap">通常日(その他)</td>
+              <td class="num">252台</td>
+              <td class="num">3,620G</td>
+              <td class="num"><span class="val-minus">-64,260枚</span></td>
+              <td class="num cell-cold"><span class="val-minus">-255枚</span></td>
+              <td class="num"><span class="val-minus">97.65%</span></td>
+              <td class="num">34.5%</td>
+              <td class="num">35</td>
+              <td>—</td>
+              <td>SANKYO関連賞品陳列開始</td>
+              <td>東京喰種 / 戦国乙女5 / カバネリ海門 / リコリス・リコイル</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-10-24</td>
+              <td class="center">土</td>
+              <td class="nowrap">通常日(その他)</td>
+              <td class="num">255台</td>
+              <td class="num">4,635G</td>
+              <td class="num"><span class="val-plus">+27,570枚</span></td>
+              <td class="num cell-hot"><span class="val-plus">+108枚</span></td>
+              <td class="num">100.78%</td>
+              <td class="num">41.6%</td>
+              <td class="num">58</td>
+              <td>捉取材 ＜I ♥ イケブクロ 〜ブクロコラボ〜＞</td>
+              <td>合同オンライン抽選</td>
+              <td>東京喰種 / 戦国乙女5 / カバネリ海門 / リコリス・リコイル</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-10-23</td>
+              <td class="center">金</td>
+              <td class="nowrap">通常日(その他)</td>
+              <td class="num">236台</td>
+              <td class="num">2,096G</td>
+              <td class="num"><span class="val-minus">-33,380枚</span></td>
+              <td class="num cell-cold"><span class="val-minus">-141枚</span></td>
+              <td class="num"><span class="val-minus">97.75%</span></td>
+              <td class="num">32.6%</td>
+              <td class="num">24</td>
+              <td>—</td>
+              <td>—</td>
+              <td>東京喰種 / 戦国乙女5 / カバネリ海門 / リコリス・リコイル</td>
+            </tr>
+            </tbody>
+            </table>
+          </div>
+        </div>
+        
+    </section>
+
+    
+        <div class="card">
+          <h3>池袋駅周辺の他ホールデータ</h3>
+          <ul style="margin: 10px 0 0 20px; line-height: 2;">
+            <li><a href="yasuda_nishiikebukuro6.html">やすだ 西池袋6号店</a></li><li><a href="koshien_ikebukuro.html">甲子園 池袋店</a></li><li><a href="maruhan_ikebukuro.html">マルハン池袋店</a></li><li><a href="maruhan_ikebukuro_slotbase.html">マルハン池袋SLOTBASE</a></li><li><a href="yasuda9.html">YASUDA9</a></li><li><a href="rakuen_ikebukuro.html">楽園 池袋店</a></li><li><a href="rakuen_ikebukuro_greenside.html">楽園池袋店グリーンサイド</a></li><li><a href="slot_toho_ikebukuro.html">SLOT TOHO池袋店</a></li><li><a href="prego_ex_ikebukuro.html">プレゴEX 池袋南口店</a></li><li><a href="smart_prego_ikebukuro.html">スマートプレゴ池袋</a></li>
+          </ul>
+        </div>
+        
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>※掲載データは過去実績の統計集計であり、将来の出玉を保証するものではありません。</p>
+      <p><a href="../privacy.html">プライバシーポリシー・免責事項</a></p>
+    </div>
+  </footer>
+  
+        <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+        <script>
+          document.addEventListener("DOMContentLoaded", () => {
+            const ctx = document.getElementById("conditionChart");
+            if (!ctx) return;
+            const labels = ["特日 × 媒体取材", "特日のみ（取材なし）", "通常日 × 媒体取材", "通常日 × 店舗公式告知", "通常営業（特日・取材・告知なし）"];
+            const diffs = [257, 335, 75, -77, -68];
+            const rates = [101.78, 102.44, 100.67, 99.06, 99.17];
+            new Chart(ctx, {
+              data: {
+                labels: labels,
+                datasets: [
+                  {
+                    type: "bar",
+                    label: "台平均差枚 (枚)",
+                    data: diffs,
+                    backgroundColor: diffs.map(v => v >= 0 ? "rgba(220, 38, 38, 0.75)" : "rgba(37, 99, 235, 0.65)"),
+                    borderRadius: 4,
+                    yAxisID: "yDiff"
+                  },
+                  {
+                    type: "line",
+                    label: "G数加重出率 (%)",
+                    data: rates,
+                    borderColor: "#d97706",
+                    backgroundColor: "#d97706",
+                    borderWidth: 2,
+                    tension: 0.2,
+                    yAxisID: "yRate"
+                  }
+                ]
+              },
+              options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                interaction: { mode: "index", intersect: false },
+                scales: {
+                  yDiff: {
+                    type: "linear",
+                    position: "left",
+                    title: { display: true, text: "台平均差枚 (枚)" }
+                  },
+                  yRate: {
+                    type: "linear",
+                    position: "right",
+                    grid: { drawOnChartArea: false },
+                    title: { display: true, text: "加重出率 (%)" }
+                  }
+                }
+              }
+            });
+          });
+        </script>
+        
+</body>
+</html>

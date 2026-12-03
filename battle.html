@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>東武東上線 月間差枚バトル（3部門ランキング） | 東武東上線 スロットデータラボ</title>
+  <meta name="description" content="東武東上線沿線パチスロ店の月間1台あたり平均差枚ランキング。全日トータル・特定日週末限定・ジャグラー部門の3部門で徹底比較。">
+  <link rel="canonical" href="https://naka555-re.github.io/toujou-pachislo/battle.html">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="site-title"><a href="index.html">東武東上線 スロットデータラボ</a></div>
+      <p class="subtitle">沿線ホールの特日・取材実績・月間差枚ランキングの統計アーカイブ</p>
+      <nav class="header-nav">
+        <a href="index.html" class="nav-link">店舗一覧・個別分析</a>
+        <a href="battle.html" class="nav-link active">🏆 月間差枚バトル（3部門）</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h1>🏆 東武東上線 月間差枚バトル</h1>
+      <p class="store-meta" style="margin-bottom:0;">
+        単日の偶然によるブレを平準化し、ホールの本当の地力を<strong>「1台あたり平均差枚」</strong>で横並び比較する月間ランキングです。
+      </p>
+    </section>
+
+    
+        <div class="filter-bar" style="justify-content:space-between; flex-wrap:wrap;">
+          <div style="display:flex; align-items:center; gap:10px;">
+            <label for="month-select">対象月を選択：</label>
+            <select id="month-select"><option value="2026-12">2026年12月度</option><option value="2026-11">2026年11月度</option><option value="2026-10">2026年10月度</option><option value="2026-09">2026年09月度</option><option value="2026-08">2026年08月度</option><option value="2026-07">2026年07月度</option><option value="2026-06">2026年06月度</option><option value="2026-05">2026年05月度</option></select>
+          </div>
+          <span class="store-meta" style="margin:0;">最終更新：2026-12-03 ／ 指標：1台あたり平均差枚（設置台数差を排除）</span>
+        </div>
+
+        <div class="card">
+          <h3>① 全日トータル部門（ベースの甘さランキング）</h3>
+          <p class="store-meta">月の全営業日を通じた1台あたり平均差枚。日々のベース設定の高さ・地力を評価</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th class="center">順位</th>
+                  <th>店舗名</th>
+                  <th>最寄駅</th>
+                  <th class="num">集計日数</th>
+                  <th class="num">1台平均差枚</th>
+                  <th class="num">G数加重出率</th>
+                  <th class="num">勝率</th>
+                </tr>
+              </thead>
+              <tbody id="tbody-all">
+                <tr>
+                  <td class="center"><span class="rank-badge rank-1">1位</span></td>
+                  <td><a href="stores/exa_first.html"><strong>EXA FIRST</strong></a></td>
+                  <td><span class="station-badge" style="margin:0;">成増駅</span></td>
+                  <td class="num">2日</td>
+                  <td class="num cell-hot"><span class="val-plus">+114枚</span></td>
+                  <td class="num">100.96%</td>
+                  <td class="num">39.2%</td>
+                </tr>
+                </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>② 特定日・週末限定部門（勝負どころランキング）</h3>
+          <p class="store-meta">各店舗の特日および土日のみを対象とした1台あたり平均差枚。メリハリ営業店の本気度を評価</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th class="center">順位</th>
+                  <th>店舗名</th>
+                  <th>最寄駅</th>
+                  <th class="num">対象日数</th>
+                  <th class="num">1台平均差枚</th>
+                  <th class="num">G数加重出率</th>
+                  <th class="num">勝率</th>
+                </tr>
+              </thead>
+              <tbody id="tbody-special">
+                <tr>
+                  <td class="center"><span class="rank-badge rank-1">1位</span></td>
+                  <td><a href="stores/exa_first.html"><strong>EXA FIRST</strong></a></td>
+                  <td><span class="station-badge" style="margin:0;">成増駅</span></td>
+                  <td class="num">1日</td>
+                  <td class="num cell-hot"><span class="val-plus">+165枚</span></td>
+                  <td class="num"><span class="val-plus">101.07%</span></td>
+                  <td class="num">39.2%</td>
+                </tr>
+                </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>③ ジャグラー部門（ジャグラーシリーズ限定ランキング）</h3>
+          <p class="store-meta">ジャグラー系機種のみの月間1台平均差枚・総G数基準の合算確率・REG確率</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th class="center">順位</th>
+                  <th>店舗名</th>
+                  <th>最寄駅</th>
+                  <th class="num">集計日数</th>
+                  <th class="num">1台平均差枚</th>
+                  <th class="num">G数加重出率</th>
+                  <th class="num">合成確率</th>
+                  <th class="num">REG確率</th>
+                </tr>
+              </thead>
+              <tbody id="tbody-juggler">
+                <tr>
+                  <td class="center"><span class="rank-badge rank-1">1位</span></td>
+                  <td><a href="stores/exa_first.html"><strong>EXA FIRST</strong></a></td>
+                  <td><span class="station-badge" style="margin:0;">成増駅</span></td>
+                  <td class="num">2日</td>
+                  <td class="num "><span class="val-minus">-28枚</span></td>
+                  <td class="num">99.79%</td>
+                  <td class="num">1/152.4</td>
+                  <td class="num">1/356.7</td>
+                </tr>
+                </tbody>
+            </table>
+          </div>
+        </div>
+
+        <script id="battle-data" type="application/json">{"2026-12": {"all": [{"store_id": "exa_first", "store_name": "EXA FIRST", "station": "成増", "days": 2, "avg_diff": 114, "payout_rate": 100.96, "win_rate": 39.2}], "special": [{"store_id": "exa_first", "store_name": "EXA FIRST", "station": "成増", "days": 1, "avg_diff": 165, "payout_rate": 101.07, "win_rate": 39.2}], "juggler": [{"store_id": "exa_first", "store_name": "EXA FIRST", "station": "成増", "days": 2, "avg_diff": -28, "payout_rate": 99.79, "win_rate": 40.8, "comb_prob": "1/152.4", "reg_prob": "1/356.7"}]}, "2026-11": {"all": [{"store_id": "exa_first", "store_name": "EXA FIRST", "station": "成増", "days": 30, "avg_diff": 31, "payout_rate": 100.29, "win_rate": 37.4}, {"store_id": "parlor_dios_shimoakatsuka", "store_name": "パーラーディオス 下赤塚本店", "station": "下赤塚", "days": 19, "avg_diff": -127, "payout_rate": 98.15, "win_rate": 32.7}, {"store_id": "yasuda5", "store_name": "YASUDA5", "station": "大山", "days": 25, "avg_diff": -23, "payout_rate": 99.74, "win_rate": 35.4}, {"store_id": "yasuda7", "store_name": "YASUDA7", "station": "池袋", "days": 21, "avg_diff": -52, "payout_rate": 99.41, "win_rate": 33.1}, {"store_id": "rakuen_ikebukuro_greenside", "store_name": "楽園池袋店グリーンサイド", "station": "池袋", "days": 20, "avg_diff": -2, "payout_rate": 99.99, "win_rate": 37.6}], "special": [{"store_id": "exa_first", "store_name": "EXA FIRST", "station": "成増", "days": 12, "avg_diff": 64, "payout_rate": 100.5, "win_rate": 38.2}, {"store_id": "parlor_dios_shimoakatsuka", "store_name": "パーラーディオス 下赤塚本店", "station": "下赤塚", "days": 5, "avg_diff": -60, "payout_rate": 99.28, "win_rate": 35.8}, {"store_id": "yasuda5", "store_name": "YASUDA5", "station": "大山", "days": 9, "avg_diff": -25, "payout_rate": 99.78, "win_rate": 38.5}, {"store_id": "yasuda7", "store_name": "YASUDA7", "station": "池袋", "days": 7, "avg_diff": -44, "payout_rate": 99.63, "win_rate": 34.6}, {"store_id": "rakuen_ikebukuro_greenside", "store_name": "楽園池袋店グリーンサイド", "station": "池袋", "days": 7, "avg_diff": 73, "payout_rate": 100.49, "win_rate": 40.1}], "juggler": [{"store_id": "exa_first", "store_name": "EXA FIRST", "station": "成増", "days": 30, "avg_diff": -19, "payout_rate": 99.84, "win_rate": 38.2, "comb_prob": "1/152.0", "reg_prob": "1/359.7"}, {"store_id": "parlor_dios_shimoakatsuka", "store_name": "パーラーディオス 下赤塚本店", "station": "下赤塚", "days": 19, "avg_diff": -115, "payout_rate": 98.53, "win_rate": 33.4, "comb_prob": "1/266.3", "reg_prob": "—"}, {"store_id": "yasuda5", "store_name": "YASUDA5", "station": "大山", "days": 25, "avg_diff": 10, "payout_rate": 100.09, "win_rate": 37.7, "comb_prob": "1/148.6", "reg_prob": "1/338.9"}, {"store_id": "rakuen_ikebukuro_greenside", "store_name": "楽園池袋店グリーンサイド", "station": "池袋", "days": 20, "avg_diff": 2, "payout_rate": 100.02, "win_rate": 41.8, "comb_prob": "1/150.3", "reg_prob": "1/350.0"}]}, "2026-10": {"all": [{"store_id": "exa_first", "store_name": "EXA FIRST", "station": "成増", "days": 31, "avg_diff": 15, "payout_rate": 100.14, "win_rate": 35.9}, {"store_id": "parlor_dios_shimoakatsuka", "store_name": "パーラーディオス 下赤塚本店", "station": "下赤塚", "days": 31, "avg_diff": -135, "payout_rate": 97.98, "win_rate": 33.2}, {"store_id": "yasuda5", "store_name": "YASUDA5", "station": "大山", "days": 31, "avg_diff": -54, "payout_rate": 99.39, "win_rate": 35.9}, {"store_id": "yasuda7", "store_name": "YASUDA7", "station": "池袋", "days": 31, "avg_diff": -27, "payout_rate": 99.69, "win_rate": 34.6}, {"store_id": "rakuen_ikebukuro_greenside", "store_name": "楽園池袋店グリーンサイド", "station": "池袋", "days": 21, "avg_diff": 90, "payout_rate": 100.75, "win_rate": 39.7}], "special": [{"store_id": "exa_first", "store_name": "EXA FIRST", "station": "成増", "days": 13, "avg_diff": 40, "payout_rate": 100.31, "win_rate": 37.0}, {"store_id": "parlor_dios_shimoakatsuka", "store_name": "パーラーディオス 下赤塚本店", "station": "下赤塚", "days": 9, "avg_diff": -80, "payout_rate": 98.93, "win_rate": 34.6}, {"store_id": "yasuda5", "store_name": "YASUDA5", "station": "大山", "days": 11, "avg_diff": -74, "payout_rate": 99.38, "win_rate": 37.2}, {"store_id": "yasuda7", "store_name": "YASUDA7", "station": "池袋", "days": 11, "avg_diff": -15, "payout_rate": 99.88, "win_rate": 36.0}, {"store_id": "rakuen_ikebukuro_greenside", "store_name": "楽園池袋店グリーンサイド", "station": "池袋", "days": 8, "avg_diff": 178, "payout_rate": 101.23, "win_rate": 42.5}], "juggler": [{"store_id": "exa_first", "store_name": "EXA FIRST", "station": "成増", "days": 31, "avg_diff": -50, "payout_rate": 99.57, "win_rate": 36.0, "comb_prob": "1/152.2", "reg_prob": "1/354.7"}, {"store_id": "parlor_dios_shimoakatsuka", "store_name": "パーラーディオス 下赤塚本店", "station": "下赤塚", "days": 31, "avg_diff": -110, "payout_rate": 98.62, "win_rate": 34.8, "comb_prob": "1/266.1", "reg_prob": "—"}, {"store_id": "yasuda5", "store_name": "YASUDA5", "station": "大山", "days": 31, "avg_diff": -1, "payout_rate": 99.99, "win_rate": 39.0, "comb_prob": "1/149.0", "reg_prob": "1/337.5"}, {"store_id": "rakuen_ikebukuro_greenside", "store_name": "楽園池袋店グリーンサイド", "station": "池袋", "days": 21, "avg_diff": -15, "payout_rate": 99.89, "win_rate": 41.7, "comb_prob": "1/150.7", "reg_prob": "1/351.6"}]}, "2026-09": {"all": [{"store_id": "exa_first", "store_name": "EXA FIRST", "station": "成増", "days": 30, "avg_diff": -13, "payout_rate": 99.89, "win_rate": 35.3}, {"store_id": "parlor_dios_shimoakatsuka", "store_name": "パーラーディオス 下赤塚本店", "station": "下赤塚", "days": 30, "avg_diff": -108, "payout_rate": 98.39, "win_rate": 33.2}, {"store_id": "yasuda5", "store_name": "YASUDA5", "station": "大山", "days": 30, "avg_diff": -36, "payout_rate": 99.6, "win_rate": 34.6}, {"store_id": "yasuda7", "store_name": "YASUDA7", "station": "池袋", "days": 30, "avg_diff": -17, "payout_rate": 99.82, "win_rate": 35.2}, {"store_id": "rakuen_ikebukuro_greenside", "store_name": "楽園池袋店グリーンサイド", "station": "池袋", "days": 1, "avg_diff": 784, "payout_rate": 104.02, "win_rate": 47.8}], "special": [{"store_id": "exa_first", "store_name": "EXA FIRST", "station": "成増", "days": 13, "avg_diff": -2, "payout_rate": 99.99, "win_rate": 37.1}, {"store_id": "parlor_dios_shimoakatsuka", "store_name": "パーラーディオス 下赤塚本店", "station": "下赤塚", "days": 8, "avg_diff": -43, "payout_rate": 99.45, "win_rate": 37.1}, {"store_id": "yasuda5", "store_name": "YASUDA5", "station": "大山", "days": 10, "avg_diff": -39, "payout_rate": 99.65, "win_rate": 36.3}, {"store_id": "yasuda7", "store_name": "YASUDA7", "station": "池袋", "days": 10, "avg_diff": 4, "payout_rate": 100.03, "win_rate": 36.5}], "juggler": [{"store_id": "exa_first", "store_name": "EXA FIRST", "station": "成増", "days": 30, "avg_diff": -63, "payout_rate": 99.44, "win_rate": 35.1, "comb_prob": "1/152.5", "reg_prob": "1/355.9"}, {"store_id": "parlor_dios_shimoakatsuka", "store_name": "パーラーディオス 下赤塚本店", "station": "下赤塚", "days": 30, "avg_diff": -144, "payout_rate": 98.12, "win_rate": 32.9, "comb_prob": "1/269.0", "reg_prob": "—"}, {"store_id": "yasuda5", "store_name": "YASUDA5", "station": "大山", "days": 30, "avg_diff": -10, "payout_rate": 99.91, "win_rate": 38.0, "comb_prob": "1/148.4", "reg_prob": "1/336.1"}, {"store_id": "rakuen_ikebukuro_greenside", "store_name": "楽園池袋店グリーンサイド", "station": "池袋", "days": 1, "avg_diff": -171, "payout_rate": 99.18, "win_rate": 42.9, "comb_prob": "1/189.3", "reg_prob": "1/426.7"}]}, "2026-08": {"all": [{"store_id": "exa_first", "store_name": "EXA FIRST", "station": "成増", "days": 31, "avg_diff": 20, "payout_rate": 100.18, "win_rate": 37.1}, {"store_id": "parlor_dios_shimoakatsuka", "store_name": "パーラーディオス 下赤塚本店", "station": "下赤塚", "days": 13, "avg_diff": -150, "payout_rate": 97.65, "win_rate": 32.9}, {"store_id": "yasuda5", "store_name": "YASUDA5", "station": "大山", "days": 13, "avg_diff": 1, "payout_rate": 100.01, "win_rate": 35.9}, {"store_id": "yasuda7", "store_name": "YASUDA7", "station": "池袋", "days": 31, "avg_diff": -22, "payout_rate": 99.77, "win_rate": 33.7}, {"store_id": "rakuen_ikebukuro_greenside", "store_name": "楽園池袋店グリーンサイド", "station": "池袋", "days": 10, "avg_diff": 71, "payout_rate": 100.54, "win_rate": 38.8}], "special": [{"store_id": "exa_first", "store_name": "EXA FIRST", "station": "成増", "days": 16, "avg_diff": 17, "payout_rate": 100.13, "win_rate": 37.9}, {"store_id": "parlor_dios_shimoakatsuka", "store_name": "パーラーディオス 下赤塚本店", "station": "下赤塚", "days": 4, "avg_diff": -61, "payout_rate": 99.19, "win_rate": 34.6}, {"store_id": "yasuda5", "store_name": "YASUDA5", "station": "大山", "days": 5, "avg_diff": 26, "payout_rate": 100.23, "win_rate": 38.1}, {"store_id": "yasuda7", "store_name": "YASUDA7", "station": "池袋", "days": 13, "avg_diff": 55, "payout_rate": 100.47, "win_rate": 35.8}, {"store_id": "rakuen_ikebukuro_greenside", "store_name": "楽園池袋店グリーンサイド", "station": "池袋", "days": 4, "avg_diff": 106, "payout_rate": 100.66, "win_rate": 42.1}], "juggler": [{"store_id": "exa_first", "store_name": "EXA FIRST", "station": "成増", "days": 31, "avg_diff": -18, "payout_rate": 99.85, "win_rate": 37.8, "comb_prob": "1/151.5", "reg_prob": "1/356.2"}, {"store_id": "parlor_dios_shimoakatsuka", "store_name": "パーラーディオス 下赤塚本店", "station": "下赤塚", "days": 13, "avg_diff": -123, "payout_rate": 98.39, "win_rate": 34.3, "comb_prob": "1/267.7", "reg_prob": "—"}, {"store_id": "yasuda5", "store_name": "YASUDA5", "station": "大山", "days": 13, "avg_diff": 92, "payout_rate": 100.76, "win_rate": 41.7, "comb_prob": "1/145.8", "reg_prob": "1/331.0"}, {"store_id": "rakuen_ikebukuro_greenside", "store_name": "楽園池袋店グリーンサイド", "station": "池袋", "days": 10, "avg_diff": 20, "payout_rate": 100.14, "win_rate": 41.9, "comb_prob": "1/149.8", "reg_prob": "1/348.8"}]}, "2026-07": {"all": [{"store_id": "yasuda7", "store_name": "YASUDA7", "station": "池袋", "days": 22, "avg_diff": 35, "payout_rate": 100.38, "win_rate": 36.0}, {"store_id": "rakuen_ikebukuro_greenside", "store_name": "楽園池袋店グリーンサイド", "station": "池袋", "days": 30, "avg_diff": 25, "payout_rate": 100.2, "win_rate": 39.1}], "special": [{"store_id": "yasuda7", "store_name": "YASUDA7", "station": "池袋", "days": 8, "avg_diff": 127, "payout_rate": 101.03, "win_rate": 38.9}, {"store_id": "rakuen_ikebukuro_greenside", "store_name": "楽園池袋店グリーンサイド", "station": "池袋", "days": 14, "avg_diff": 63, "payout_rate": 100.42, "win_rate": 40.7}], "juggler": [{"store_id": "rakuen_ikebukuro_greenside", "store_name": "楽園池袋店グリーンサイド", "station": "池袋", "days": 30, "avg_diff": 9, "payout_rate": 100.06, "win_rate": 43.3, "comb_prob": "1/149.7", "reg_prob": "1/349.7"}]}, "2026-06": {"all": [{"store_id": "rakuen_ikebukuro_greenside", "store_name": "楽園池袋店グリーンサイド", "station": "池袋", "days": 30, "avg_diff": 17, "payout_rate": 100.14, "win_rate": 38.3}], "special": [{"store_id": "rakuen_ikebukuro_greenside", "store_name": "楽園池袋店グリーンサイド", "station": "池袋", "days": 11, "avg_diff": 33, "payout_rate": 100.23, "win_rate": 39.9}], "juggler": [{"store_id": "rakuen_ikebukuro_greenside", "store_name": "楽園池袋店グリーンサイド", "station": "池袋", "days": 30, "avg_diff": -34, "payout_rate": 99.74, "win_rate": 39.2, "comb_prob": "1/151.1", "reg_prob": "1/353.9"}]}, "2026-05": {"all": [{"store_id": "rakuen_ikebukuro_greenside", "store_name": "楽園池袋店グリーンサイド", "station": "池袋", "days": 7, "avg_diff": 101, "payout_rate": 100.74, "win_rate": 40.9}], "special": [{"store_id": "rakuen_ikebukuro_greenside", "store_name": "楽園池袋店グリーンサイド", "station": "池袋", "days": 3, "avg_diff": -89, "payout_rate": 99.41, "win_rate": 38.7}], "juggler": [{"store_id": "rakuen_ikebukuro_greenside", "store_name": "楽園池袋店グリーンサイド", "station": "池袋", "days": 7, "avg_diff": 2, "payout_rate": 100.01, "win_rate": 43.6, "comb_prob": "1/149.3", "reg_prob": "1/343.5"}]}}</script>
+        <script>
+          document.addEventListener("DOMContentLoaded", () => {
+            const sel = document.getElementById("month-select");
+            const rawEl = document.getElementById("battle-data");
+            if (!sel || !rawEl) return;
+            const data = JSON.parse(rawEl.textContent);
+
+            const fmtDiff = (v) => v > 0 ? `<span class="val-plus">+${v.toLocaleString()}枚</span>` : (v < 0 ? `<span class="val-minus">${v.toLocaleString()}枚</span>` : "0枚");
+            const fmtRate = (r) => r >= 101 ? `<span class="val-plus">${r.toFixed(2)}%</span>` : (r < 99.5 ? `<span class="val-minus">${r.toFixed(2)}%</span>` : `${r.toFixed(2)}%`);
+            const heat = (v) => v >= 100 ? "cell-hot" : (v > 0 ? "cell-warm" : (v <= -100 ? "cell-cold" : ""));
+            const badge = (i) => i <= 3 ? `<span class="rank-badge rank-${i}">${i}位</span>` : `<span class="rank-badge">${i}位</span>`;
+
+            sel.addEventListener("change", () => {
+              const m = data[sel.value];
+              if (!m) return;
+
+              const renderStd = (rows, elId) => {
+                const sorted = [...rows].sort((a, b) => (b.avg_diff - a.avg_diff) || (b.payout_rate - a.payout_rate));
+                document.getElementById(elId).innerHTML = sorted.length
+                  ? sorted.map((r, idx) => `
+                    <tr>
+                      <td class="center">${badge(idx + 1)}</td>
+                      <td><a href="stores/${r.store_id}.html"><strong>${r.store_name}</strong></a></td>
+                      <td><span class="station-badge" style="margin:0;">${r.station}駅</span></td>
+                      <td class="num">${r.days}日</td>
+                      <td class="num ${heat(r.avg_diff)}">${fmtDiff(r.avg_diff)}</td>
+                      <td class="num">${fmtRate(r.payout_rate)}</td>
+                      <td class="num">${r.win_rate.toFixed(1)}%</td>
+                    </tr>`).join("")
+                  : '<tr><td colspan="7" class="center">該当データがありません</td></tr>';
+              };
+
+              renderStd(m.all, "tbody-all");
+              renderStd(m.special, "tbody-special");
+
+              const jugSorted = [...m.juggler].sort((a, b) => (b.avg_diff - a.avg_diff) || (b.payout_rate - a.payout_rate));
+              document.getElementById("tbody-juggler").innerHTML = jugSorted.length
+                ? jugSorted.map((r, idx) => `
+                  <tr>
+                    <td class="center">${badge(idx + 1)}</td>
+                    <td><a href="stores/${r.store_id}.html"><strong>${r.store_name}</strong></a></td>
+                    <td><span class="station-badge" style="margin:0;">${r.station}駅</span></td>
+                    <td class="num">${r.days}日</td>
+                    <td class="num ${heat(r.avg_diff)}">${fmtDiff(r.avg_diff)}</td>
+                    <td class="num">${fmtRate(r.payout_rate)}</td>
+                    <td class="num">${r.comb_prob}</td>
+                    <td class="num">${r.reg_prob}</td>
+                  </tr>`).join("")
+                : '<tr><td colspan="8" class="center">該当データがありません</td></tr>';
+            });
+          });
+        </script>
+        
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>※掲載データは過去実績の統計集計であり、将来の出玉を保証するものではありません。</p>
+      <p><a href="privacy.html">プライバシーポリシー・免責事項</a></p>
+    </div>
+  </footer>
+</body>
+</html>

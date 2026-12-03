@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>東武東上線 スロットデータラボ | 沿線ホールの特日・取材・月間差枚分析</title>
+  <meta name="description" content="東武東上線（池袋〜朝霞）のパチスロ店舗別データ分析サイト。特日×取材の信頼度、店長X示唆、月間1台あたり平均差枚バトルを公開。">
+  <link rel="canonical" href="https://naka555-re.github.io/toujou-pachislo/">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="index">
+  <header class="site-header">
+    <div class="container">
+      <h1><a href="index.html">東武東上線 スロットデータラボ</a></h1>
+      <p class="subtitle">沿線ホールの特日・取材実績・月間差枚ランキングの統計アーカイブ</p>
+      <nav class="header-nav">
+        <a href="index.html" class="nav-link active">店舗一覧・個別分析</a>
+        <a href="battle.html" class="nav-link">🏆 月間差枚バトル（3部門）</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card battle-banner">
+      <div>
+        <span class="station-badge">看板企画・自動集計</span>
+        <h2 style="font-size:1.15rem; margin-bottom:4px;">🏆 東武東上線 月間差枚バトル（3部門ランキング）</h2>
+        <p class="store-meta" style="margin-bottom:0;">
+          1台あたり平均差枚で規模に関係なくガチ比較！「全日トータル」「特定日・週末限定」「ジャグラー部門」を公開中
+        </p>
+      </div>
+      <a href="battle.html" class="btn" style="white-space:nowrap;">ランキングを見る →</a>
+    </section>
+
+    
+        <section id="notice-board">
+          <div class="card notice-card">
+            <h3>🔥 直近の注目X投稿・匂わせ速報</h3>
+            <div class="notice-list">
+            <div class="notice-item">
+              <div class="notice-meta">
+                <span class="tag">coming soon</span>
+                <span class="station-badge" style="margin:0;">成増駅</span>
+                <a href="stores/exa_first.html"><strong>EXA FIRST</strong></a>
+                <span class="sub-num">（2026-12-02 投稿）</span>
+              </div>
+              <p class="notice-text">「12/? coming soon」のティザー投稿あり（12月の特日示唆か⁉）</p>
+              <a href="https://x.com/exafirst_2024" target="_blank" rel="noopener noreferrer" class="mini-x-link">𝕏 元ポストを確認 →</a>
+            </div>
+            </div>
+          </div>
+        </section>
+        
+
+    <!-- 広告枠プレースホルダー -->
+    <!-- <div class="ad-slot"></div> -->
+
+    <section class="filter-bar">
+      <label for="station-filter">最寄駅で絞り込み：</label>
+      <select id="station-filter">
+        <option value="all">すべての駅（朝霞〜池袋）</option>
+        <option value="朝霞">朝霞駅</option><option value="和光市">和光市駅</option><option value="成増">成増駅</option><option value="下赤塚">下赤塚駅</option><option value="東武練馬">東武練馬駅</option><option value="上板橋">上板橋駅</option><option value="ときわ台">ときわ台駅</option><option value="大山">大山駅</option><option value="下板橋">下板橋駅</option><option value="池袋">池袋駅</option>
+      </select>
+    </section>
+
+    <section id="store-list" class="store-grid">
+      
+        <article class="card store-card" data-station="朝霞">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; flex-wrap:wrap; margin-bottom:6px;">
+              <span class="station-badge" style="margin-bottom:0;">朝霞駅</span>
+              <div style="display:flex; gap:4px; flex-wrap:wrap;">
+                
+                
+              </div>
+            </div>
+            <h2>ピーアーク朝霞</h2>
+            <p class="store-meta">埼玉県朝霞市本町3-1-56</p>
+            <div class="tag-list">
+              <span class="tag">3のつく日</span><span class="tag">9のつく日</span>
+            </div>
+          </div>
+          <a href="stores/pear_asaka.html" class="btn secondary">
+            店舗情報・集計状況
+          </a>
+        </article>
+        
+        <article class="card store-card" data-station="和光市">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; flex-wrap:wrap; margin-bottom:6px;">
+              <span class="station-badge" style="margin-bottom:0;">和光市駅</span>
+              <div style="display:flex; gap:4px; flex-wrap:wrap;">
+                
+                
+              </div>
+            </div>
+            <h2>ミリオン和光店パチンコ館</h2>
+            <p class="store-meta">埼玉県和光市丸山台1-11-1</p>
+            <div class="tag-list">
+              <span class="tag">0のつく日</span>
+            </div>
+          </div>
+          <a href="stores/million_wako_p.html" class="btn secondary">
+            店舗情報・集計状況
+          </a>
+        </article>
+        
+        <article class="card store-card" data-station="和光市">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; flex-wrap:wrap; margin-bottom:6px;">
+              <span class="station-badge" style="margin-bottom:0;">和光市駅</span>
+              <div style="display:flex; gap:4px; flex-wrap:wrap;">
+                
+                
+              </div>
+            </div>
+            <h2>ミリオン和光店スロット館</h2>
+            <p class="store-meta">埼玉県和光市本町3-3-1</p>
+            <div class="tag-list">
+              <span class="tag">0のつく日</span><span class="tag">5のつく日</span>
+            </div>
+          </div>
+          <a href="stores/million_wako_s.html" class="btn secondary">
+            店舗情報・集計状況
+          </a>
+        </article>
+        
+        <article class="card store-card" data-station="成増">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; flex-wrap:wrap; margin-bottom:6px;">
+              <span class="station-badge" style="margin-bottom:0;">成増駅</span>
+              <div style="display:flex; gap:4px; flex-wrap:wrap;">
+                <a href="https://x.com/exafirst_2024" target="_blank" rel="noopener noreferrer" class="mini-x-link">𝕏 公式</a>
+                
+              </div>
+            </div>
+            <h2>EXA FIRST</h2>
+            <p class="store-meta">東京都板橋区成増2-12-7（403台）</p>
+            <div class="tag-list">
+              <span class="tag">1のつく日</span><span class="tag">7のつく日</span>
+            </div>
+          </div>
+          <a href="stores/exa_first.html" class="btn">
+            特日・取材分析を見る
+          </a>
+        </article>
+        
+        <article class="card store-card" data-station="成増">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; flex-wrap:wrap; margin-bottom:6px;">
+              <span class="station-badge" style="margin-bottom:0;">成増駅</span>
+              <div style="display:flex; gap:4px; flex-wrap:wrap;">
+                <a href="https://x.com/narimas1130" target="_blank" rel="noopener noreferrer" class="mini-x-link">𝕏 公式</a>
+                
+              </div>
+            </div>
+            <h2>コンサートホールエフ成増</h2>
+            <p class="store-meta">東京都板橋区成増2-21-21 2</p>
+            <div class="tag-list">
+              <span class="tag">2のつく日</span><span class="tag">8のつく日</span>
+            </div>
+          </div>
+          <a href="stores/concert_hall_f_narimasu.html" class="btn secondary">
+            店舗情報・集計状況
+          </a>
+        </article>
+        
+        <article class="card store-card" data-station="下赤塚">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; flex-wrap:wrap; margin-bottom:6px;">
+              <span class="station-badge" style="margin-bottom:0;">下赤塚駅</span>
+              <div style="display:flex; gap:4px; flex-wrap:wrap;">
+                <a href="https://x.com/shoukunps" target="_blank" rel="noopener noreferrer" class="mini-x-link">𝕏 公式</a>
+                
+              </div>
+            </div>
+            <h2>将軍 下赤塚店</h2>
+            <p class="store-meta">東京都板橋区赤塚新町1-21-9</p>
+            <div class="tag-list">
+              <span class="tag">6のつく日</span>
+            </div>
+          </div>
+          <a href="stores/shogun_shimoakatsuka.html" class="btn secondary">
+            店舗情報・集計状況
+          </a>
+        </article>
+        
+        <article class="card store-card" data-station="下赤塚">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; flex-wrap:wrap; margin-bottom:6px;">
+              <span class="station-badge" style="margin-bottom:0;">下赤塚駅</span>
+              <div style="display:flex; gap:4px; flex-wrap:wrap;">
+                
+                
+              </div>
+            </div>
+            <h2>パーラーディオス 下赤塚本店</h2>
+            <p class="store-meta">東京都板橋区赤塚2-1-8（74台）</p>
+            <div class="tag-list">
+              <span class="tag none">特日データ調査中</span>
+            </div>
+          </div>
+          <a href="stores/parlor_dios_shimoakatsuka.html" class="btn">
+            特日・取材分析を見る
+          </a>
+        </article>
+        
+        <article class="card store-card" data-station="東武練馬">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; flex-wrap:wrap; margin-bottom:6px;">
+              <span class="station-badge" style="margin-bottom:0;">東武練馬駅</span>
+              <div style="display:flex; gap:4px; flex-wrap:wrap;">
+                
+                
+              </div>
+            </div>
+            <h2>パーラーワールド</h2>
+            <p class="store-meta">東京都板橋区徳丸3-17-5</p>
+            <div class="tag-list">
+              <span class="tag none">特日データ調査中</span>
+            </div>
+          </div>
+          <a href="stores/parlor_world.html" class="btn secondary">
+            店舗情報・集計状況
+          </a>
+        </article>
+        
+        <article class="card store-card" data-station="東武練馬">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; flex-wrap:wrap; margin-bottom:6px;">
+              <span class="station-badge" style="margin-bottom:0;">東武練馬駅</span>
+              <div style="display:flex; gap:4px; flex-wrap:wrap;">
+                
+                
+              </div>
+            </div>
+            <h2>ミリオン東武練馬店スロット館</h2>
+            <p class="store-meta">東京都練馬区北町2-21-9</p>
+            <div class="tag-list">
+              <span class="tag">0のつく日</span>
+            </div>
+          </div>
+          <a href="stores/million_tobunerima_s.html" class="btn secondary">
+            店舗情報・集計状況
+          </a>
+        </article>
+        
+        <article class="card store-card" data-station="上板橋">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; flex-wrap:wrap; margin-bottom:6px;">
+              <span class="station-badge" style="margin-bottom:0;">上板橋駅</span>
+              <div style="display:flex; gap:4px; flex-wrap:wrap;">
+                
+                
+              </div>
+            </div>
+            <h2>シード 上板橋店</h2>
+            <p class="store-meta">東京都板橋区常盤台4-33-8 1階</p>
+            <div class="tag-list">
+              <span class="tag none">特日データ調査中</span>
+            </div>
+          </div>
+          <a href="stores/seed_kamiitabashi.html" class="btn secondary">
+            店舗情報・集計状況
+          </a>
+        </article>
+        
+        <article class="card store-card" data-station="上板橋">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; flex-wrap:wrap; margin-bottom:6px;">
+              <span class="station-badge" style="margin-bottom:0;">上板橋駅</span>
+              <div style="display:flex; gap:4px; flex-wrap:wrap;">
+                
+                
+              </div>
+            </div>
+            <h2>ホワイトタイガー</h2>
+            <p class="store-meta">東京都板橋区常盤台4-34-1</p>
+            <div class="tag-list">
+              <span class="tag none">特日データ調査中</span>
+            </div>
+          </div>
+          <a href="stores/white_tiger.html" class="btn secondary">
+            店舗情報・集計状況
+          </a>
+        </article>
+        
+        <article class="card store-card" data-station="ときわ台">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; flex-wrap:wrap; margin-bottom:6px;">
+              <span class="station-badge" style="margin-bottom:0;">ときわ台駅</span>
+              <div style="display:flex; gap:4px; flex-wrap:wrap;">
+                
+                
+              </div>
+            </div>
+            <h2>クラウン ときわ台</h2>
+            <p class="store-meta">東京都板橋区南常盤台1-22-10</p>
+            <div class="tag-list">
+              <span class="tag none">特日データ調査中</span>
+            </div>
+          </div>
+          <a href="stores/crown_tokiwadai.html" class="btn secondary">
+            店舗情報・集計状況
+          </a>
+        </article>
+        
+        <article class="card store-card" data-station="大山">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; flex-wrap:wrap; margin-bottom:6px;">
+              <span class="station-badge" style="margin-bottom:0;">大山駅</span>
+              <div style="display:flex; gap:4px; flex-wrap:wrap;">
+                <a href="https://x.com/yy_yasuda5" target="_blank" rel="noopener noreferrer" class="mini-x-link">𝕏 公式</a>
+                
+              </div>
+            </div>
+            <h2>YASUDA5</h2>
+            <p class="store-meta">東京都板橋区大山東町60-10（238台）</p>
+            <div class="tag-list">
+              <span class="tag">5のつく日</span>
+            </div>
+          </div>
+          <a href="stores/yasuda5.html" class="btn">
+            特日・取材分析を見る
+          </a>
+        </article>
+        
+        <article class="card store-card" data-station="大山">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; flex-wrap:wrap; margin-bottom:6px;">
+              <span class="station-badge" style="margin-bottom:0;">大山駅</span>
+              <div style="display:flex; gap:4px; flex-wrap:wrap;">
+                <a href="https://x.com/ooyama_rakuen" target="_blank" rel="noopener noreferrer" class="mini-x-link">𝕏 公式</a>
+                
+              </div>
+            </div>
+            <h2>楽園 ハッピーロード大山</h2>
+            <p class="store-meta">東京都板橋区大山町32-3</p>
+            <div class="tag-list">
+              <span class="tag">1のつく日</span><span class="tag">7のつく日</span>
+            </div>
+          </div>
+          <a href="stores/rakuen_oyama.html" class="btn secondary">
+            店舗情報・集計状況
+          </a>
+        </article>
+        
+        <article class="card store-card" data-station="大山">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; flex-wrap:wrap; margin-bottom:6px;">
+              <span class="station-badge" style="margin-bottom:0;">大山駅</span>
+              <div style="display:flex; gap:4px; flex-wrap:wrap;">
+                <a href="https://x.com/MARUHANooyama" target="_blank" rel="noopener noreferrer" class="mini-x-link">𝕏 公式</a>
+                <a href="https://x.com/shuji_pten" target="_blank" rel="noopener noreferrer" class="mini-x-link" style="background:#fee2e2; color:#991b1b;">𝕏 店長</a>
+              </div>
+            </div>
+            <h2>マルハン大山店</h2>
+            <p class="store-meta">東京都板橋区大山町39-1 マルハン大山ビル</p>
+            <div class="tag-list">
+              <span class="tag">7のつく日</span>
+            </div>
+          </div>
+          <a href="stores/maruhan_oyama.html" class="btn secondary">
+            店舗情報・集計状況
+          </a>
+        </article>
+        
+        <article class="card store-card" data-station="大山">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; flex-wrap:wrap; margin-bottom:6px;">
+              <span class="station-badge" style="margin-bottom:0;">大山駅</span>
+              <div style="display:flex; gap:4px; flex-wrap:wrap;">
+                <a href="https://x.com/ooyama_ocean888" target="_blank" rel="noopener noreferrer" class="mini-x-link">𝕏 公式</a>
+                
+              </div>
+            </div>
+            <h2>スロットオーシャン</h2>
+            <p class="store-meta">東京都板橋区大山東町21-5</p>
+            <div class="tag-list">
+              <span class="tag none">特日データ調査中</span>
+            </div>
+          </div>
+          <a href="stores/slot_ocean.html" class="btn secondary">
+            店舗情報・集計状況
+          </a>
+        </article>
+        
+        <article class="card store-card" data-station="下板橋">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; flex-wrap:wrap; margin-bottom:6px;">
+              <span class="station-badge" style="margin-bottom:0;">下板橋駅</span>
+              <div style="display:flex; gap:4px; flex-wrap:wrap;">
+                
+                
+              </div>
+            </div>
+            <h2>ニュースポーツ</h2>
+            <p class="store-meta">東京都板橋区板橋1-53-4</p>
+            <div class="tag-list">
+              <span class="tag none">特日データ調査中</span>
+            </div>
+          </div>
+          <a href="stores/new_sports.html" class="btn secondary">
+            店舗情報・集計状況
+          </a>
+        </article>
+        
+        <article class="card store-card" data-station="池袋">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; flex-wrap:wrap; margin-bottom:6px;">
+              <span class="station-badge" style="margin-bottom:0;">池袋駅</span>
+              <div style="display:flex; gap:4px; flex-wrap:wrap;">
+                
+                
+              </div>
+            </div>
+            <h2>やすだ 西池袋6号店</h2>
+            <p class="store-meta">東京都豊島区西池袋1-36-3</p>
+            <div class="tag-list">
+              <span class="tag">6のつく日</span>
+            </div>
+          </div>
+          <a href="stores/yasuda_nishiikebukuro6.html" class="btn secondary">
+            店舗情報・集計状況
+          </a>
+        </article>
+        
+        <article class="card store-card" data-station="池袋">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; flex-wrap:wrap; margin-bottom:6px;">
+              <span class="station-badge" style="margin-bottom:0;">池袋駅</span>
+              <div style="display:flex; gap:4px; flex-wrap:wrap;">
+                
+                
+              </div>
+            </div>
+            <h2>甲子園 池袋店</h2>
+            <p class="store-meta">東京都豊島区西池袋1-22-8 第1三笠ビル 1F・B1</p>
+            <div class="tag-list">
+              <span class="tag none">特日データ調査中</span>
+            </div>
+          </div>
+          <a href="stores/koshien_ikebukuro.html" class="btn secondary">
+            店舗情報・集計状況
+          </a>
+        </article>
+        
+        <article class="card store-card" data-station="池袋">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; flex-wrap:wrap; margin-bottom:6px;">
+              <span class="station-badge" style="margin-bottom:0;">池袋駅</span>
+              <div style="display:flex; gap:4px; flex-wrap:wrap;">
+                
+                
+              </div>
+            </div>
+            <h2>マルハン池袋店</h2>
+            <p class="store-meta">東京都豊島区東池袋1-43-5 文芸坐ビル B1F・1F・2F</p>
+            <div class="tag-list">
+              <span class="tag">7のつく日</span>
+            </div>
+          </div>
+          <a href="stores/maruhan_ikebukuro.html" class="btn secondary">
+            店舗情報・集計状況
+          </a>
+        </article>
+        
+        <article class="card store-card" data-station="池袋">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; flex-wrap:wrap; margin-bottom:6px;">
+              <span class="station-badge" style="margin-bottom:0;">池袋駅</span>
+              <div style="display:flex; gap:4px; flex-wrap:wrap;">
+                
+                
+              </div>
+            </div>
+            <h2>マルハン池袋SLOTBASE</h2>
+            <p class="store-meta">東京都豊島区東池袋1-43-6 D-BOXビル 1F</p>
+            <div class="tag-list">
+              <span class="tag">7のつく日</span>
+            </div>
+          </div>
+          <a href="stores/maruhan_ikebukuro_slotbase.html" class="btn secondary">
+            店舗情報・集計状況
+          </a>
+        </article>
+        
+        <article class="card store-card" data-station="池袋">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; flex-wrap:wrap; margin-bottom:6px;">
+              <span class="station-badge" style="margin-bottom:0;">池袋駅</span>
+              <div style="display:flex; gap:4px; flex-wrap:wrap;">
+                <a href="https://x.com/yasuda_ike7" target="_blank" rel="noopener noreferrer" class="mini-x-link">𝕏 公式</a>
+                <a href="https://x.com/y_tencho_hassy" target="_blank" rel="noopener noreferrer" class="mini-x-link" style="background:#fee2e2; color:#991b1b;">𝕏 店長</a>
+              </div>
+            </div>
+            <h2>YASUDA7</h2>
+            <p class="store-meta">東京都豊島区東池袋1-42-3 安田屋東口ビル（255台）</p>
+            <div class="tag-list">
+              <span class="tag">7のつく日</span>
+            </div>
+          </div>
+          <a href="stores/yasuda7.html" class="btn">
+            特日・取材分析を見る
+          </a>
+        </article>
+        
+        <article class="card store-card" data-station="池袋">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; flex-wrap:wrap; margin-bottom:6px;">
+              <span class="station-badge" style="margin-bottom:0;">池袋駅</span>
+              <div style="display:flex; gap:4px; flex-wrap:wrap;">
+                <a href="https://x.com/yasuda_ike7" target="_blank" rel="noopener noreferrer" class="mini-x-link">𝕏 公式</a>
+                <a href="https://x.com/y_tencho_hassy" target="_blank" rel="noopener noreferrer" class="mini-x-link" style="background:#fee2e2; color:#991b1b;">𝕏 店長</a>
+              </div>
+            </div>
+            <h2>YASUDA9</h2>
+            <p class="store-meta">東京都豊島区東池袋1-42-4 1階・栃木屋本店ビル</p>
+            <div class="tag-list">
+              <span class="tag">9のつく日</span>
+            </div>
+          </div>
+          <a href="stores/yasuda9.html" class="btn secondary">
+            店舗情報・集計状況
+          </a>
+        </article>
+        
+        <article class="card store-card" data-station="池袋">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; flex-wrap:wrap; margin-bottom:6px;">
+              <span class="station-badge" style="margin-bottom:0;">池袋駅</span>
+              <div style="display:flex; gap:4px; flex-wrap:wrap;">
+                
+                
+              </div>
+            </div>
+            <h2>楽園 池袋店</h2>
+            <p class="store-meta">東京都豊島区南池袋1-24-5</p>
+            <div class="tag-list">
+              <span class="tag">1のつく日</span><span class="tag">7のつく日</span>
+            </div>
+          </div>
+          <a href="stores/rakuen_ikebukuro.html" class="btn secondary">
+            店舗情報・集計状況
+          </a>
+        </article>
+        
+        <article class="card store-card" data-station="池袋">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; flex-wrap:wrap; margin-bottom:6px;">
+              <span class="station-badge" style="margin-bottom:0;">池袋駅</span>
+              <div style="display:flex; gap:4px; flex-wrap:wrap;">
+                
+                
+              </div>
+            </div>
+            <h2>楽園池袋店グリーンサイド</h2>
+            <p class="store-meta">東京都豊島区南池袋1-26-8 第16野萩ビル（336台）</p>
+            <div class="tag-list">
+              <span class="tag">1のつく日</span><span class="tag">7のつく日</span>
+            </div>
+          </div>
+          <a href="stores/rakuen_ikebukuro_greenside.html" class="btn">
+            特日・取材分析を見る
+          </a>
+        </article>
+        
+        <article class="card store-card" data-station="池袋">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; flex-wrap:wrap; margin-bottom:6px;">
+              <span class="station-badge" style="margin-bottom:0;">池袋駅</span>
+              <div style="display:flex; gap:4px; flex-wrap:wrap;">
+                
+                
+              </div>
+            </div>
+            <h2>SLOT TOHO池袋店</h2>
+            <p class="store-meta">東京都豊島区東池袋1-11-1 池袋東口ホテルホワイトシティ 1F・B1F</p>
+            <div class="tag-list">
+              <span class="tag none">特日データ調査中</span>
+            </div>
+          </div>
+          <a href="stores/slot_toho_ikebukuro.html" class="btn secondary">
+            店舗情報・集計状況
+          </a>
+        </article>
+        
+        <article class="card store-card" data-station="池袋">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; flex-wrap:wrap; margin-bottom:6px;">
+              <span class="station-badge" style="margin-bottom:0;">池袋駅</span>
+              <div style="display:flex; gap:4px; flex-wrap:wrap;">
+                
+                
+              </div>
+            </div>
+            <h2>プレゴEX 池袋南口店</h2>
+            <p class="store-meta">東京都豊島区南池袋1-21-2 1階・ヒューマックスパビリオン南池袋</p>
+            <div class="tag-list">
+              <span class="tag">5のつく日</span>
+            </div>
+          </div>
+          <a href="stores/prego_ex_ikebukuro.html" class="btn secondary">
+            店舗情報・集計状況
+          </a>
+        </article>
+        
+        <article class="card store-card" data-station="池袋">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; flex-wrap:wrap; margin-bottom:6px;">
+              <span class="station-badge" style="margin-bottom:0;">池袋駅</span>
+              <div style="display:flex; gap:4px; flex-wrap:wrap;">
+                
+                
+              </div>
+            </div>
+            <h2>スマートプレゴ池袋</h2>
+            <p class="store-meta">東京都豊島区南池袋1-21-2 B1F・ヒューマックスパビリオン南池袋</p>
+            <div class="tag-list">
+              <span class="tag">5のつく日</span>
+            </div>
+          </div>
+          <a href="stores/smart_prego_ikebukuro.html" class="btn secondary">
+            店舗情報・集計状況
+          </a>
+        </article>
+        
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>※掲載データは過去実績の統計集計であり、将来の出玉を保証するものではありません。</p>
+      <p><a href="privacy.html">プライバシーポリシー・免責事項</a></p>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

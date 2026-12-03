@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YASUDA5（大山駅）の特日・取材・店長X分析 | 東武東上線 スロットデータラボ</title>
+  <meta name="description" content="東武東上線大山駅「YASUDA5」の特日（5のつく日）・媒体取材・店長X示唆・店舗公式告知データの統計分析レポート。">
+  <link rel="canonical" href="https://naka555-re.github.io/toujou-pachislo/stores/yasuda5.html">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="site-title"><a href="../index.html">東武東上線 スロットデータラボ</a></div>
+      <p class="subtitle">沿線ホールの特日・取材実績・月間差枚ランキングの統計アーカイブ</p>
+      <nav class="header-nav">
+        <a href="../index.html" class="nav-link">店舗一覧・個別分析</a>
+        <a href="../battle.html" class="nav-link">🏆 月間差枚バトル（3部門）</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb">
+      <a href="../index.html">← 店舗一覧に戻る</a> ／ 大山駅エリア
+    </nav>
+
+    <section class="card">
+      <div class="store-top-row">
+        <div>
+          <span class="station-badge">大山駅</span>
+          <h1>YASUDA5</h1>
+        </div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;"><a href="https://x.com/yy_yasuda5" target="_blank" rel="noopener noreferrer" class="x-link-btn">𝕏 店舗公式 (@yy_yasuda5)</a></div>
+      </div>
+      <p class="store-meta">住所：東京都板橋区大山東町60-10 ／ 営業時間：10:00〜 ／ TEL：03-3964-3436 ／ スロット台数：238台</p>
+      <div class="tag-list"><span class="tag">5のつく日</span></div>
+    </section>
+
+    
+
+    <!-- 広告枠プレースホルダー -->
+    <!-- <div class="ad-slot"></div> -->
+
+    <section>
+      
+        <div class="card takeaway-card">
+          <h3>狙い目・立ち回りサマリー（結論）</h3>
+          <p class="store-meta">集計期間：2026-08-19 〜 2026-11-26（計99営業日 / 最終更新：2026-12-03）</p>
+          <div class="takeaway-grid">
+            <div class="takeaway-box">
+              <div class="takeaway-label">最優先の狙い目条件</div>
+              <div class="takeaway-val"><strong>特日のみ（取材なし）</strong><br>台平均 <span class="val-plus">+89枚</span> / 出率 100.65%（10日）</div>
+            </div>
+            <div class="takeaway-box">
+              <div class="takeaway-label">期待できる媒体取材</div>
+              <div class="takeaway-val"><p class='store-meta'>プラス実績の取材データ蓄積中</p></div>
+            </div>
+            <div class="takeaway-box">
+              <div class="takeaway-label">強い店長ポスト・X示唆</div>
+              <div class="takeaway-val"><p class='store-meta'>プラス実績の店長・店舗Xデータ蓄積中</p></div>
+            </div>
+            <div class="takeaway-box">
+              <div class="takeaway-label">好調な指定おすすめ機種</div>
+              <div class="takeaway-val"><p class='store-meta'>おすすめ機種データ蓄積中</p></div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="card">
+          <h3>1. 特日 × 媒体取材 × 店長・店舗X 条件別パフォーマンス</h3>
+          <div class="chart-box">
+            <canvas id="conditionChart"></canvas>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>条件区分</th>
+                  <th class="num">日数</th>
+                  <th class="num">平均G数</th>
+                  <th class="num">台平均差枚</th>
+                  <th class="num">G数加重出率</th>
+                  <th class="num">勝率</th>
+                  <th class="num">好結果率</th>
+                  <th class="num">+2000枚超</th>
+                </tr>
+              </thead>
+              <tbody>
+            <tr>
+              <td><strong>特日のみ（取材なし）</strong></td>
+              <td class="num">10日</td>
+              <td class="num">4,567G</td>
+              <td class="num cell-warm"><span class="val-plus">+89枚</span></td>
+              <td class="num">100.65%</td>
+              <td class="num">40.6%</td>
+              <td class="num">24.9%</td>
+              <td class="num">37.2台</td>
+            </tr>
+            
+            <tr>
+              <td><strong>通常営業（特日・取材・告知なし）</strong></td>
+              <td class="num">89日</td>
+              <td class="num">2,797G</td>
+              <td class="num "><span class="val-minus">-48枚</span></td>
+              <td class="num"><span class="val-minus">99.43%</span></td>
+              <td class="num">34.8%</td>
+              <td class="num">15.7%</td>
+              <td class="num">20.7台</td>
+            </tr>
+            </tbody>
+            </table>
+          </div>
+        </div>
+        
+        <div class="card">
+          <h3>2. 特定日区分別の実績比較（出率順）</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>特定日区分</th>
+                  <th class="num">日数</th>
+                  <th class="num">平均G数</th>
+                  <th class="num">台平均差枚</th>
+                  <th class="num">G数加重出率</th>
+                  <th class="num">勝率</th>
+                  <th class="num">+2000枚超</th>
+                </tr>
+              </thead>
+              <tbody>
+            <tr>
+              <td><strong>5のつく日</strong></td>
+              <td class="num">10日</td>
+              <td class="num">4,567G</td>
+              <td class="num cell-warm"><span class="val-plus">+89枚</span></td>
+              <td class="num">100.65%</td>
+              <td class="num">40.6%</td>
+              <td class="num">37.2台</td>
+            </tr>
+            
+            <tr>
+              <td><strong>通常日(その他)</strong></td>
+              <td class="num">89日</td>
+              <td class="num">2,797G</td>
+              <td class="num "><span class="val-minus">-48枚</span></td>
+              <td class="num"><span class="val-minus">99.43%</span></td>
+              <td class="num">34.8%</td>
+              <td class="num">20.7台</td>
+            </tr>
+            </tbody>
+            </table>
+          </div>
+        </div>
+        
+        <div class="card">
+          <h3>3. 媒体「取材」別の信頼度ランキング（全日程合算）</h3>
+          <p class="store-meta">現在、「取材」に該当するイベントデータは蓄積中です。</p>
+        </div>
+        
+        <div class="card">
+          <h3>4. 店舗公式告知・X示唆（スローガン・新装等）別の実績（全日程合算）</h3>
+          <p class="store-meta">現在、店舗告知・X示唆のデータは蓄積中です。</p>
+        </div>
+        
+        <div class="card">
+          <h3>5. 直近30営業日の日別営業レポート</h3>
+          <p class="store-meta">横スクロールで取材・店長ポスト・店舗告知・おすすめ機種の履歴を確認できます</p>
+          <div class="table-wrap">
+            <table class="report-table">
+              <thead>
+                <tr>
+                  <th>日付</th>
+                  <th>曜</th>
+                  <th>特定日区分</th>
+                  <th class="num">稼働台</th>
+                  <th class="num">平均G数</th>
+                  <th class="num">総差枚</th>
+                  <th class="num">平均差枚</th>
+                  <th class="num">加重出率</th>
+                  <th class="num">勝率</th>
+                  <th class="num">2000超</th>
+                  <th>媒体取材</th>
+                  <th>店長・店舗X告知</th>
+                  <th>おすすめ機種</th>
+                </tr>
+              </thead>
+              <tbody>
+            <tr>
+              <td class="nowrap">2026-11-26</td>
+              <td class="center">木</td>
+              <td class="nowrap">通常日(その他)</td>
+              <td class="num">226台</td>
+              <td class="num">1,774G</td>
+              <td class="num"><span class="val-plus">+5,620枚</span></td>
+              <td class="num cell-warm"><span class="val-plus">+25枚</span></td>
+              <td class="num">100.47%</td>
+              <td class="num">34.5%</td>
+              <td class="num">17</td>
+              <td>—</td>
+              <td>—</td>
+              <td>—</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-11-25</td>
+              <td class="center">水</td>
+              <td class="nowrap">5のつく日</td>
+              <td class="num">236台</td>
+              <td class="num">4,002G</td>
+              <td class="num"><span class="val-plus">+45,710枚</span></td>
+              <td class="num cell-hot"><span class="val-plus">+194枚</span></td>
+              <td class="num"><span class="val-plus">101.61%</span></td>
+              <td class="num">39.0%</td>
+              <td class="num">33</td>
+              <td>—</td>
+              <td>—</td>
+              <td>—</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-11-24</td>
+              <td class="center">火</td>
+              <td class="nowrap">通常日(その他)</td>
+              <td class="num">216台</td>
+              <td class="num">1,783G</td>
+              <td class="num"><span class="val-plus">+62,340枚</span></td>
+              <td class="num cell-hot"><span class="val-plus">+289枚</span></td>
+              <td class="num"><span class="val-plus">105.39%</span></td>
+              <td class="num">37.5%</td>
+              <td class="num">18</td>
+              <td>—</td>
+              <td>—</td>
+              <td>—</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-11-23</td>
+              <td class="center">月</td>
+              <td class="nowrap">通常日(その他)</td>
+              <td class="num">237台</td>
+              <td class="num">2,827G</td>
+              <td class="num"><span class="val-minus">-10,930枚</span></td>
+              <td class="num "><span class="val-minus">-46枚</span></td>
+              <td class="num"><span class="val-minus">99.46%</span></td>
+              <td class="num">33.8%</td>
+              <td class="num">22</td>
+              <td>—</td>
+              <td>—</td>
+              <td>—</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-11-22</td>
+              <td class="center">日</td>
+              <td class="nowrap">通常日(その他)</td>
+              <td class="num">238台</td>
+              <td class="num">3,704G</td>
+              <td class="num"><span class="val-minus">-97,550枚</span></td>
+              <td class="num cell-cold"><span class="val-minus">-410枚</span></td>
+              <td class="num"><span class="val-minus">96.31%</span></td>
+              <td class="num">29.8%</td>
+              <td class="num">23</td>
+              <td>—</td>
+              <td>—</td>
+              <td>—</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-11-21</td>
+              <td class="center">土</td>
+              <td class="nowrap">通常日(その他)</td>
+              <td class="num">238台</td>
+              <td class="num">3,118G</td>
+              <td class="num"><span class="val-minus">-38,900枚</span></td>
+              <td class="num cell-cold"><span class="val-minus">-163枚</span></td>
+              <td class="num"><span class="val-minus">98.25%</span></td>
+              <td class="num">33.6%</td>
+              <td class="num">20</td>
+              <td>—</td>
+              <td>—</td>
+              <td>—</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-11-20</td>
+              <td class="center">金</td>
+              <td class="nowrap">通常日(その他)</td>
+              <td class="num">221台</td>
+              <td class="num">1,872G</td>
+              <td class="num"><span class="val-minus">-25,560枚</span></td>
+              <td class="num cell-cold"><span class="val-minus">-116枚</span></td>
+              <td class="num"><span class="val-minus">97.94%</span></td>
+              <td class="num">29.4%</td>
+              <td class="num">9</td>
+              <td>—</td>
+              <td>—</td>
+              <td>—</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-11-19</td>
+              <td class="center">木</td>
+              <td class="nowrap">通常日(その他)</td>
+              <td class="num">230台</td>
+              <td class="num">1,848G</td>
+              <td class="num"><span class="val-minus">-44,990枚</span></td>
+              <td class="num cell-cold"><span class="val-minus">-196枚</span></td>
+              <td class="num"><span class="val-minus">96.47%</span></td>
+              <td class="num">30.0%</td>
+              <td class="num">9</td>
+              <td>—</td>
+              <td>—</td>
+              <td>—</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-11-18</td>
+              <td class="center">水</td>
+              <td class="nowrap">通常日(その他)</td>
+              <td class="num">231台</td>
+              <td class="num">3,099G</td>
+              <td class="num"><span class="val-plus">+23,500枚</span></td>
+              <td class="num cell-hot"><span class="val-plus">+102枚</span></td>
+              <td class="num"><span class="val-plus">101.09%</span></td>
+              <td class="num">40.3%</td>
+              <td class="num">25</td>
+              <td>—</td>
+              <td>—</td>
+              <td>—</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-11-17</td>
+              <td class="center">火</td>
+              <td class="nowrap">通常日(その他)</td>
+              <td class="num">215台</td>
+              <td class="num">1,816G</td>
+              <td class="num"><span class="val-plus">+650枚</span></td>
+              <td class="num cell-warm"><span class="val-plus">+3枚</span></td>
+              <td class="num">100.06%</td>
+              <td class="num">30.7%</td>
+              <td class="num">14</td>
+              <td>—</td>
+              <td>—</td>
+              <td>—</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-11-16</td>
+              <td class="center">月</td>
+              <td class="nowrap">通常日(その他)</td>
+              <td class="num">225台</td>
+              <td class="num">2,146G</td>
+              <td class="num"><span class="val-plus">+6,900枚</span></td>
+              <td class="num cell-warm"><span class="val-plus">+31枚</span></td>
+              <td class="num">100.48%</td>
+              <td class="num">36.4%</td>
+              <td class="num">20</td>
+              <td>—</td>
+              <td>—</td>
+              <td>—</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-11-15</td>
+              <td class="center">日</td>
+              <td class="nowrap">5のつく日</td>
+              <td class="num">238台</td>
+              <td class="num">5,620G</td>
+              <td class="num"><span class="val-plus">+47,770枚</span></td>
+              <td class="num cell-hot"><span class="val-plus">+201枚</span></td>
+              <td class="num"><span class="val-plus">101.19%</span></td>
+              <td class="num">48.7%</td>
+              <td class="num">48</td>
+              <td>—</td>
+              <td>—</td>
+              <td>—</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-11-14</td>
+              <td class="center">土</td>
+              <td class="nowrap">通常日(その他)</td>
+              <td class="num">235台</td>
+              <td class="num">3,193G</td>
+              <td class="num"><span class="val-minus">-7,670枚</span></td>
+              <td class="num "><span class="val-minus">-33枚</span></td>
+              <td class="num">99.66%</td>
+              <td class="num">37.9%</td>
+              <td class="num">26</td>
+              <td>—</td>
+              <td>—</td>
+              <td>—</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-11-13</td>
+              <td class="center">金</td>
+              <td class="nowrap">通常日(その他)</td>
+              <td class="num">220台</td>
+              <td class="num">2,250G</td>
+              <td class="num"><span class="val-plus">+6,760枚</span></td>
+              <td class="num cell-warm"><span class="val-plus">+31枚</span></td>
+              <td class="num">100.46%</td>
+              <td class="num">37.3%</td>
+              <td class="num">17</td>
+              <td>—</td>
+              <td>—</td>
+              <td>—</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-11-12</td>
+              <td class="center">木</td>
+              <td class="nowrap">通常日(その他)</td>
+              <td class="num">204台</td>
+              <td class="num">1,572G</td>
+              <td class="num"><span class="val-minus">-29,750枚</span></td>
+              <td class="num cell-cold"><span class="val-minus">-146枚</span></td>
+              <td class="num"><span class="val-minus">96.91%</span></td>
+              <td class="num">27.5%</td>
+              <td class="num">10</td>
+              <td>—</td>
+              <td>—</td>
+              <td>—</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-11-11</td>
+              <td class="center">水</td>
+              <td class="nowrap">通常日(その他)</td>
+              <td class="num">236台</td>
+              <td class="num">3,485G</td>
+              <td class="num"><span class="val-minus">-24,450枚</span></td>
+              <td class="num cell-cold"><span class="val-minus">-104枚</span></td>
+              <td class="num"><span class="val-minus">99.01%</span></td>
+              <td class="num">35.6%</td>
+              <td class="num">28</td>
+              <td>—</td>
+              <td>—</td>
+              <td>—</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-11-09</td>
+              <td class="center">月</td>
+              <td class="nowrap">通常日(その他)</td>
+              <td class="num">222台</td>
+              <td class="num">2,255G</td>
+              <td class="num"><span class="val-plus">+52,810枚</span></td>
+              <td class="num cell-hot"><span class="val-plus">+238枚</span></td>
+              <td class="num"><span class="val-plus">103.52%</span></td>
+              <td class="num">40.1%</td>
+              <td class="num">20</td>
+              <td>—</td>
+              <td>—</td>
+              <td>—</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-11-08</td>
+              <td class="center">日</td>
+              <td class="nowrap">通常日(その他)</td>
+              <td class="num">237台</td>
+              <td class="num">4,451G</td>
+              <td class="num"><span class="val-plus">+24,320枚</span></td>
+              <td class="num cell-hot"><span class="val-plus">+103枚</span></td>
+              <td class="num">100.77%</td>
+              <td class="num">43.5%</td>
+              <td class="num">33</td>
+              <td>—</td>
+              <td>—</td>
+              <td>—</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-11-07</td>
+              <td class="center">土</td>
+              <td class="nowrap">通常日(その他)</td>
+              <td class="num">236台</td>
+              <td class="num">3,474G</td>
+              <td class="num"><span class="val-plus">+7,490枚</span></td>
+              <td class="num cell-warm"><span class="val-plus">+32枚</span></td>
+              <td class="num">100.30%</td>
+              <td class="num">44.5%</td>
+              <td class="num">24</td>
+              <td>—</td>
+              <td>—</td>
+              <td>—</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-11-06</td>
+              <td class="center">金</td>
+              <td class="nowrap">通常日(その他)</td>
+              <td class="num">220台</td>
+              <td class="num">1,852G</td>
+              <td class="num"><span class="val-minus">-38,670枚</span></td>
+              <td class="num cell-cold"><span class="val-minus">-176枚</span></td>
+              <td class="num"><span class="val-minus">96.84%</span></td>
+              <td class="num">27.7%</td>
+              <td class="num">6</td>
+              <td>—</td>
+              <td>—</td>
+              <td>—</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-11-05</td>
+              <td class="center">木</td>
+              <td class="nowrap">5のつく日</td>
+              <td class="num">234台</td>
+              <td class="num">3,993G</td>
+              <td class="num"><span class="val-minus">-18,010枚</span></td>
+              <td class="num "><span class="val-minus">-77枚</span></td>
+              <td class="num"><span class="val-minus">99.36%</span></td>
+              <td class="num">35.0%</td>
+              <td class="num">34</td>
+              <td>—</td>
+              <td>—</td>
+              <td>—</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-11-04</td>
+              <td class="center">水</td>
+              <td class="nowrap">通常日(その他)</td>
+              <td class="num">211台</td>
+              <td class="num">1,955G</td>
+              <td class="num"><span class="val-minus">-33,260枚</span></td>
+              <td class="num cell-cold"><span class="val-minus">-158枚</span></td>
+              <td class="num"><span class="val-minus">97.31%</span></td>
+              <td class="num">28.4%</td>
+              <td class="num">14</td>
+              <td>—</td>
+              <td>—</td>
+              <td>—</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-11-03</td>
+              <td class="center">火</td>
+              <td class="nowrap">通常日(その他)</td>
+              <td class="num">233台</td>
+              <td class="num">3,595G</td>
+              <td class="num"><span class="val-minus">-17,540枚</span></td>
+              <td class="num "><span class="val-minus">-75枚</span></td>
+              <td class="num"><span class="val-minus">99.30%</span></td>
+              <td class="num">33.9%</td>
+              <td class="num">27</td>
+              <td>—</td>
+              <td>—</td>
+              <td>—</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-11-02</td>
+              <td class="center">月</td>
+              <td class="nowrap">通常日(その他)</td>
+              <td class="num">230台</td>
+              <td class="num">2,763G</td>
+              <td class="num"><span class="val-minus">-8,310枚</span></td>
+              <td class="num "><span class="val-minus">-36枚</span></td>
+              <td class="num">99.56%</td>
+              <td class="num">32.6%</td>
+              <td class="num">25</td>
+              <td>—</td>
+              <td>—</td>
+              <td>—</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-11-01</td>
+              <td class="center">日</td>
+              <td class="nowrap">通常日(その他)</td>
+              <td class="num">236台</td>
+              <td class="num">3,671G</td>
+              <td class="num"><span class="val-minus">-17,220枚</span></td>
+              <td class="num "><span class="val-minus">-73枚</span></td>
+              <td class="num"><span class="val-minus">99.34%</span></td>
+              <td class="num">34.7%</td>
+              <td class="num">33</td>
+              <td>—</td>
+              <td>—</td>
+              <td>—</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-10-31</td>
+              <td class="center">土</td>
+              <td class="nowrap">通常日(その他)</td>
+              <td class="num">237台</td>
+              <td class="num">3,519G</td>
+              <td class="num"><span class="val-minus">-52,240枚</span></td>
+              <td class="num cell-cold"><span class="val-minus">-220枚</span></td>
+              <td class="num"><span class="val-minus">97.91%</span></td>
+              <td class="num">31.6%</td>
+              <td class="num">25</td>
+              <td>—</td>
+              <td>—</td>
+              <td>—</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-10-30</td>
+              <td class="center">金</td>
+              <td class="nowrap">通常日(その他)</td>
+              <td class="num">227台</td>
+              <td class="num">1,982G</td>
+              <td class="num"><span class="val-minus">-22,100枚</span></td>
+              <td class="num "><span class="val-minus">-97枚</span></td>
+              <td class="num"><span class="val-minus">98.36%</span></td>
+              <td class="num">35.2%</td>
+              <td class="num">13</td>
+              <td>—</td>
+              <td>—</td>
+              <td>—</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-10-29</td>
+              <td class="center">木</td>
+              <td class="nowrap">通常日(その他)</td>
+              <td class="num">226台</td>
+              <td class="num">2,031G</td>
+              <td class="num"><span class="val-minus">-31,420枚</span></td>
+              <td class="num cell-cold"><span class="val-minus">-139枚</span></td>
+              <td class="num"><span class="val-minus">97.72%</span></td>
+              <td class="num">31.9%</td>
+              <td class="num">10</td>
+              <td>—</td>
+              <td>—</td>
+              <td>—</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-10-28</td>
+              <td class="center">水</td>
+              <td class="nowrap">通常日(その他)</td>
+              <td class="num">235台</td>
+              <td class="num">2,822G</td>
+              <td class="num"><span class="val-minus">-18,130枚</span></td>
+              <td class="num "><span class="val-minus">-77枚</span></td>
+              <td class="num"><span class="val-minus">99.09%</span></td>
+              <td class="num">40.4%</td>
+              <td class="num">22</td>
+              <td>—</td>
+              <td>—</td>
+              <td>—</td>
+            </tr>
+            
+            <tr>
+              <td class="nowrap">2026-10-27</td>
+              <td class="center">火</td>
+              <td class="nowrap">通常日(その他)</td>
+              <td class="num">232台</td>
+              <td class="num">2,187G</td>
+              <td class="num"><span class="val-minus">-23,600枚</span></td>
+              <td class="num cell-cold"><span class="val-minus">-102枚</span></td>
+              <td class="num"><span class="val-minus">98.45%</span></td>
+              <td class="num">37.1%</td>
+              <td class="num">16</td>
+              <td>—</td>
+              <td>—</td>
+              <td>—</td>
+            </tr>
+            </tbody>
+            </table>
+          </div>
+        </div>
+        
+    </section>
+
+    
+        <div class="card">
+          <h3>大山駅周辺の他ホールデータ</h3>
+          <ul style="margin: 10px 0 0 20px; line-height: 2;">
+            <li><a href="rakuen_oyama.html">楽園 ハッピーロード大山</a></li><li><a href="maruhan_oyama.html">マルハン大山店</a></li><li><a href="slot_ocean.html">スロットオーシャン</a></li>
+          </ul>
+        </div>
+        
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>※掲載データは過去実績の統計集計であり、将来の出玉を保証するものではありません。</p>
+      <p><a href="../privacy.html">プライバシーポリシー・免責事項</a></p>
+    </div>
+  </footer>
+  
+        <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+        <script>
+          document.addEventListener("DOMContentLoaded", () => {
+            const ctx = document.getElementById("conditionChart");
+            if (!ctx) return;
+            const labels = ["特日のみ（取材なし）", "通常営業（特日・取材・告知なし）"];
+            const diffs = [89, -48];
+            const rates = [100.65, 99.43];
+            new Chart(ctx, {
+              data: {
+                labels: labels,
+                datasets: [
+                  {
+                    type: "bar",
+                    label: "台平均差枚 (枚)",
+                    data: diffs,
+                    backgroundColor: diffs.map(v => v >= 0 ? "rgba(220, 38, 38, 0.75)" : "rgba(37, 99, 235, 0.65)"),
+                    borderRadius: 4,
+                    yAxisID: "yDiff"
+                  },
+                  {
+                    type: "line",
+                    label: "G数加重出率 (%)",
+                    data: rates,
+                    borderColor: "#d97706",
+                    backgroundColor: "#d97706",
+                    borderWidth: 2,
+                    tension: 0.2,
+                    yAxisID: "yRate"
+                  }
+                ]
+              },
+              options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                interaction: { mode: "index", intersect: false },
+                scales: {
+                  yDiff: {
+                    type: "linear",
+                    position: "left",
+                    title: { display: true, text: "台平均差枚 (枚)" }
+                  },
+                  yRate: {
+                    type: "linear",
+                    position: "right",
+                    grid: { drawOnChartArea: false },
+                    title: { display: true, text: "加重出率 (%)" }
+                  }
+                }
+              }
+            });
+          });
+        </script>
+        
+</body>
+</html>
